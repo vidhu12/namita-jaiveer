@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Namita &amp; Jaiveer · Anand Karaj</title>
+<meta name="description" content="Namita &amp; Jaiveer invite you to their Anand Karaj on Sunday, 7 February 2027, New Delhi.">
+<meta property="og:title" content="Namita &amp; Jaiveer · Anand Karaj">
+<meta property="og:description" content="Join us for the wedding festivities, 6–7 February 2027, New Delhi.">
+<meta property="og:image" content="https://vidhu12.github.io/namita-jaiveer/og.jpg">
+<meta property="og:url" content="https://vidhu12.github.io/namita-jaiveer/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5a1410">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="lib/code/kit.css">
+<style>
+/* GOLDEN TEMPLE: a Punjabi Sikh wedding (Namita & Jaiveer). Kumkum red, turmeric, burnished gold and cream against white marble and sky.
+   Type: Marcellus (carved capitals), Alex Brush (the small joining words), Mulish (reading text), the system Gurmukhi face for ੴ. */
+@font-face{font-family:'Marcellus';src:url(lib/fonts/Marcellus-400-latin.woff2) format('woff2')}
+@font-face{font-family:'AlexBrush';src:url(lib/fonts/AlexBrush-400-latin.woff2) format('woff2')}
+@font-face{font-family:'Mulish';src:url(lib/fonts/Mulish-400-latin.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Mulish';font-weight:500;src:url(lib/fonts/Mulish-500-latin.woff2) format('woff2')}
+@font-face{font-family:'Mulish';font-style:italic;src:url(lib/fonts/Mulish-400i-latin.woff2) format('woff2')}
+:root{--ink:#3b1d10;--ink-2:#5a2e1a;--kumkum:#a3201a;--turmeric:#e0a32a;--gold:#b88a3a;--cream:#fbf2df;--maroon:#2b0f0b;--band:clamp(30px,8vw,46px)}
+html,body{overflow-x:clip;max-width:100%}   /* nothing may widen the page: iOS ignores overflow on body alone */
+body{background:var(--maroon);color:var(--ink);font-family:'Mulish',system-ui,sans-serif;font-size:clamp(17px,4.6vw,18.5px);line-height:1.6}
+body.locked{overflow:hidden;height:100vh;height:100lvh}
+body.locked main>section:not(#cover){visibility:hidden}
+.caps{font-family:'Marcellus',serif;font-weight:400;text-transform:uppercase;letter-spacing:.12em;line-height:1.25}
+.mini{font-family:'Mulish',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.24em;font-size:12.5px;color:var(--ink-2)}
+.joint{font-family:'AlexBrush',cursive;text-transform:none;letter-spacing:0;color:var(--kumkum)}
+.gurmukhi{font-family:'Gurmukhi Sangam MN','Gurmukhi MN','Noto Sans Gurmukhi','Noto Serif Gurmukhi','Raavi','Mukta Mahee',serif}
+.lead{font-style:italic;color:var(--ink-2)}
+.copy{position:relative;z-index:5;width:min(100% - 40px,620px);margin:0 auto;padding-top:calc(10svh + env(safe-area-inset-top));text-align:center}
+.scene .copy{text-shadow:0 0 14px rgba(251,242,223,.85),0 0 30px rgba(251,242,223,.5)}
+.gdiv{display:block;width:120px;height:22px;margin:14px auto;color:var(--gold)}
+/* headings drawn in with a masked wipe as they arrive */
+.wipe{clip-path:inset(0 100% 0 0)}
+
+/* ---------- the board system ---------- */
+.scene{position:relative;min-height:100svh;overflow:hidden;isolation:isolate}
+.scene .bg{position:absolute;inset:-6% 0;z-index:0}
+.scene .bg img{width:100%;height:100%;object-fit:cover}
+.scene .mist{position:absolute;inset:0;z-index:2;pointer-events:none}
+.fade{position:absolute;left:0;right:0;bottom:0;height:14svh;z-index:3;pointer-events:none;background:linear-gradient(transparent,var(--maroon))}
+
+/* ---------- 0. the card opener -> the entrance -> the camera pushes into the glowing arch -> the Harmandir Sahib, alive ---------- */
+#cover{min-height:100vh;min-height:100lvh}
+body.locked #cover{position:fixed;inset:0;min-height:0;z-index:30}
+#cover .stage{position:absolute;inset:0;overflow:hidden}
+#cover .stage picture,#cover .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#cover .gate{z-index:3;will-change:transform}
+#cover .stage canvas{z-index:1}
+#cover .hero{z-index:1}
+#cover .couple{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;opacity:0;pointer-events:none;will-change:transform}
+.bloom{position:absolute;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;z-index:6;opacity:0;pointer-events:none;will-change:transform,opacity;
+  background:radial-gradient(circle,rgba(255,252,240,1) 0%,rgba(255,243,205,.98) 22%,rgba(252,222,150,.9) 45%,rgba(238,190,96,.55) 68%,rgba(230,170,70,0) 100%)}
+.flock{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+.bird{position:absolute;left:0;top:0;width:34px;height:28px;will-change:transform}
+.bird img{position:absolute;top:0;width:50%;height:100%;object-fit:contain}
+.bird .wl{left:0;transform-origin:100% 50%}.bird .wr{right:0;transform-origin:0 50%}
+#coverMist{opacity:0}
+.covercopy{position:absolute;left:0;right:0;z-index:5}
+#cover .covercopy{padding-top:calc(4.5svh + env(safe-area-inset-top))}
+#cover .names{font-size:clamp(25px,7.2vw,44px);color:var(--ink);margin-top:6px;white-space:nowrap}
+#cover .names .joint{font-size:.7em;margin:0 .18em}
+.carved{background:linear-gradient(100deg,#3b1d10 0%,#3b1d10 40%,#fff1c8 50%,#3b1d10 60%,#3b1d10 100%) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
+.carved .joint{-webkit-text-fill-color:var(--kumkum);color:var(--kumkum)}
+#cover .cue{position:absolute;left:0;right:0;bottom:calc(8svh + env(safe-area-inset-bottom));z-index:5;text-align:center;opacity:0}
+#cover .cue span{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(43,15,11,.55);color:#fff6e6;font-style:italic;font-size:15px;letter-spacing:.06em}
+/* the closed wedding card: a gatefold of red silk, phulkari edges, gold line work, a gold seal with ੴ on the seam */
+.card0{position:absolute;inset:0;z-index:8;perspective:1800px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flap{position:absolute;top:0;bottom:0;width:50.2%;overflow:hidden;backface-visibility:hidden;will-change:transform;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='30' height='30'><path d='M15 1.5 L28.5 15 L15 28.5 L1.5 15Z' fill='none' stroke='%23f0c66a' stroke-opacity='.17' stroke-width='.9'/><path d='M15 9 L21 15 L15 21 L9 15Z' fill='%23f0c66a' fill-opacity='.13'/><circle cx='15' cy='15' r='1.3' fill='%23ffe3a0' fill-opacity='.3'/></svg>"),
+    linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,220,180,.07) 30%,rgba(0,0,0,.12) 55%,rgba(255,220,180,.06) 80%,rgba(0,0,0,.1) 100%),
+    radial-gradient(ellipse 120% 70% at 50% 40%,#a8281d 0%,#7e1612 48%,#560e0b 100%)}
+.flap.l{left:0;transform-origin:0 50%;box-shadow:inset -18px 0 30px rgba(0,0,0,.35)}
+.flap.r{right:0;transform-origin:100% 50%;box-shadow:inset 18px 0 30px rgba(0,0,0,.35)}
+.flap::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 7px);pointer-events:none}   /* silk weave */
+.flap .bt,.flap .bb,.flap .bs{position:absolute;background-image:var(--phul);background-size:auto 100%;background-repeat:repeat-x}
+.flap .bt,.flap .bb{left:0;right:0;height:var(--band)}
+.flap .bt{top:0;border-bottom:2px solid #c99a46}.flap .bb{bottom:0;border-top:2px solid #c99a46}
+.flap .bs{top:0;bottom:0;width:var(--band);background-size:100% auto;background-repeat:repeat-y;background-image:var(--phulv)}
+.flap.l .bs{left:0;border-right:2px solid #c99a46}.flap.r .bs{right:0;border-left:2px solid #c99a46}
+.flap svg{position:absolute;inset:calc(var(--band) + 14px);width:calc(100% - 2 * var(--band) - 28px);height:calc(100% - 2 * var(--band) - 28px);color:#e3be6c}
+.flap.l svg{left:calc(var(--band) + 14px);right:10px;width:auto}.flap.r svg{right:calc(var(--band) + 14px);left:10px;width:auto}
+.flap .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+.flap .medal2{position:absolute;left:50%;top:50%;width:min(62%,250px);aspect-ratio:1;transform:translate(-50%,-50%);filter:drop-shadow(0 3px 4px rgba(40,4,2,.6)) drop-shadow(0 -1px 0 rgba(255,236,190,.35));pointer-events:none}
+.flap .medal2 svg{width:100%;height:100%}
+.flap .m2{display:none}
+/* phones: the panels are narrow, so each carries two medallions, above and below the seal */
+@media(max-aspect-ratio:4/3){.flap .medal2{width:min(58%,170px)}.flap .m1{top:24%}.flap .m2{display:block;top:76%}}
+/* a slow, soft sweep of light across the silk while the card waits (no pulsing) */
+.sweep{position:absolute;inset:0;z-index:8;pointer-events:none;overflow:hidden}
+.sweep::before{content:'';position:absolute;top:-20%;bottom:-20%;left:0;width:38%;transform:translateX(var(--sx,-120%)) skewX(-18deg);
+  background:linear-gradient(90deg,rgba(255,240,200,0),rgba(255,236,190,.16) 45%,rgba(255,250,230,.22) 50%,rgba(255,236,190,.16) 55%,rgba(255,240,200,0))}
+.seal{position:absolute;left:50%;top:50%;width:var(--sw);aspect-ratio:1;margin:calc(var(--sw) / -2) 0 0 calc(var(--sw) / -2);z-index:9;pointer-events:none}
+.card0{--sw:clamp(168px,16.8vw,288px)}   /* the image carries its own soft shadow: the seal itself reads at about clamp(140px,14vw,240px) */
+/* a photoreal gold wax seal (painted locally, ੴ pressed in code), split in two halves that crack apart on the tap */
+.seal .half{position:absolute;inset:0;will-change:transform}
+.seal .half img{width:100%;height:100%}
+.seal .h1{clip-path:polygon(0 0,52% 0,47% 30%,54% 52%,46% 74%,51% 100%,0 100%)}
+.seal .h2{clip-path:polygon(52% 0,100% 0,100% 100%,51% 100%,46% 74%,54% 52%,47% 30%)}
+.tapcue{position:absolute;left:50%;top:calc(50% + var(--sw) * .42 + 12px);transform:translateX(-50%);z-index:9;pointer-events:none;
+  padding:7px 16px;border-radius:999px;background:rgba(43,8,6,.55);color:#f6dfaa;font:500 12px/1 'Mulish',sans-serif;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap}
+
+/* ---------- 1. the invitation: cream silk with a faint phulkari ground under a gold temple arch, garlands at the sides ---------- */
+#invite{position:relative;overflow:hidden;background:#f6e8cb radial-gradient(ellipse at 50% 30%,#fffaf0,#f6e8cb 70%,#ecd9b2);padding:0 0 18svh}
+#invite::before{content:'';position:absolute;inset:0;background-image:var(--phulbg);background-size:360px auto;opacity:.06;mix-blend-mode:multiply;pointer-events:none}
+.phul{position:absolute;left:0;right:0;height:var(--band);background-size:auto 100%;background-repeat:repeat-x;z-index:3;box-shadow:0 2px 0 #b88a3a,0 -2px 0 #b88a3a}
+.phul.top{top:0}.phul.bot{bottom:0}
+#invite .copy{padding-top:calc(var(--band) + 7svh);width:min(100% - 96px,600px)}
+.archframe{position:absolute;left:50%;top:calc(var(--band) + 2.5svh);bottom:calc(var(--band) + 3svh);width:min(100% - 30px,780px);transform:translateX(-50%);z-index:2;pointer-events:none}
+.archframe svg{width:100%;height:100%;overflow:visible}
+.inglow{position:absolute;left:50%;top:calc(var(--band) + 6svh);bottom:calc(var(--band) + 8svh);width:min(100% - 50px,700px);transform:translateX(-50%);z-index:1;pointer-events:none;
+  background:radial-gradient(ellipse 60% 48% at 50% 46%,rgba(255,251,240,.95),rgba(255,248,232,.6) 60%,rgba(255,248,232,0) 100%)}
+.medal{position:relative;width:clamp(58px,16vw,78px);aspect-ratio:1;margin:2px auto 8px}
+.medal svg,.rmedal svg{position:absolute;inset:0;width:100%;height:100%}
+.medal .ring,.rmedal .ring{inset:-16%;width:132%;height:132%;color:var(--gold)}
+.rmedal .ring{color:#f3c56b}
+.onkar{font-size:clamp(24px,6.6vw,30px);line-height:1.15;color:var(--kumkum);margin:0}
+.elders{font-family:'Marcellus',serif;letter-spacing:.06em;font-size:clamp(16.5px,4.5vw,20px);line-height:1.45;color:var(--ink)}
+.elders .amp{display:block;font-family:'AlexBrush',cursive;color:var(--kumkum);font-size:1.5em;line-height:1.1}
+#invite .lead{margin:12px auto 0;max-width:30em}
+.two{display:grid;gap:4px;margin-top:16px;align-items:start}
+.two .p{padding:2px 4px}
+.two .pn{display:block;font-size:clamp(23px,6.4vw,32px);letter-spacing:.1em}
+/* the names: kumkum letters with a gold shimmer passing across them */
+.shimmer{background:linear-gradient(100deg,#a3201a 0%,#a3201a 42%,#f6d27a 50%,#a3201a 58%,#a3201a 100%) 0 0/320% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.two small{display:block;font-size:18px;line-height:1.45;color:var(--ink-2);margin-top:4px}
+.two .with{font-family:'AlexBrush',cursive;color:#8a5a1c;font-size:clamp(30px,8vw,40px);line-height:1.1;margin:2px 0}
+.when{margin-top:18px}
+.when .caps{font-size:clamp(17px,4.8vw,22px);letter-spacing:.16em}
+.when .lead{margin-top:2px}
+
+/* ---------- 2. how it began: three pages turned by the scroll ---------- */
+#story{position:relative;overflow:hidden;background:linear-gradient(#2b0f0b,#3a1a0f 40%,#2b0f0b);min-height:100svh;padding:7svh 0 8svh}
+#story .copy{text-shadow:none;color:#f6e7c8;padding-top:0}
+#story .mini{color:#e3c78f}
+#story h2{font-size:clamp(28px,8vw,44px);color:#fbf1de}
+.crest{width:clamp(84px,22vw,120px);aspect-ratio:1;margin:0 auto 6px;color:#e3c78f}
+.crest svg{width:100%;height:100%}
+.book{position:relative;width:min(92vw,560px);height:min(calc(min(92vw,560px) * .75 + 230px),calc(100svh - 150px));margin:18px auto 0;perspective:1600px}
+.page{overflow:hidden}
+@media(max-height:720px) and (max-aspect-ratio:4/3){#story .crest,#story .mini{display:none}#story{padding-top:4svh}.book{margin-top:10px;height:min(calc(min(92vw,560px) * .75 + 230px),calc(100svh - 110px))}.page p{font-size:17px;line-height:1.42}.page b{font-size:15px}}
+.page{position:absolute;inset:0;transform-origin:0 50%;border-radius:8px;padding:14px 14px 16px;display:grid;grid-template-rows:auto 1fr;gap:12px;align-content:start;
+  background:#fbf1dc;box-shadow:0 14px 30px rgba(0,0,0,.45);color:#3b1d10;backface-visibility:hidden;border-top:10px solid transparent;border-bottom:10px solid transparent;background-clip:padding-box;will-change:transform}
+.page::before,.page::after{content:'';position:absolute;left:0;right:0;height:10px;background-image:var(--phul);background-size:auto 100%;background-repeat:repeat-x}
+.page::before{top:-10px;border-radius:8px 8px 0 0}.page::after{bottom:-10px;border-radius:0 0 8px 8px}
+.page img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:4px;min-height:0}
+.page p{font-size:18px;line-height:1.5;text-align:center;padding:0 8px}
+.page b{display:block;font-family:'Marcellus',serif;font-weight:400;letter-spacing:.12em;text-transform:uppercase;font-size:16.5px;color:var(--kumkum);margin-bottom:6px}
+.page .no{position:absolute;top:8px;right:10px;font-family:'Marcellus',serif;font-size:13px;letter-spacing:.14em;color:#fff6e6;background:rgba(43,15,11,.6);padding:3px 9px;border-radius:999px}
+.dots{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(227,199,143,.35);transition:background .3s,transform .3s}
+.dots i.on{background:#e3c78f;transform:scale(1.25)}
+
+/* ---------- 3. the celebrations: two days, four big cards that turn in on the scroll ---------- */
+#rituals{position:relative;overflow:hidden;background:#2b0f0b;padding:12svh 0 16svh;color:#fbf1de}
+#rituals .copy{padding-top:0;text-shadow:none}
+#rituals .mini{color:#e3c78f}
+#rituals h2{font-size:clamp(30px,9vw,54px)}
+.curtain{position:absolute;top:0;height:100svh;width:50.5%;z-index:9;pointer-events:none;will-change:transform;
+  background:var(--phulv) repeat-y,radial-gradient(ellipse 120% 70% at 50% 40%,#8c1d16,#5a0f0c);background-size:var(--band) auto,100% 100%}
+.curtain.l{left:0;background-position:right top,0 0;box-shadow:inset -10px 0 24px rgba(0,0,0,.4)}
+.curtain.r{right:0;background-position:left top,0 0;box-shadow:inset 10px 0 24px rgba(0,0,0,.4)}
+.motifs{display:flex;justify-content:center;align-items:center;gap:clamp(12px,4vw,28px);margin:20px auto 0}
+.motifs .m{width:clamp(68px,19vw,98px);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px #b88a3a,0 0 0 6px rgba(184,138,58,.25)}
+.motifs .m img{width:100%;height:100%;object-fit:cover}
+.motifs .m.cut{background:#f6e6c4}
+.motifs .m.cut img{object-fit:contain;padding:8%}
+.day{width:min(92vw,1080px);margin:48px auto 0}
+.dayhead{text-align:center;margin-bottom:18px}
+.dayhead .caps{font-size:clamp(18px,5vw,24px);letter-spacing:.18em;color:#f3e1b4}
+.dayhead .where{font-style:italic;color:#e8d4ae;font-size:18px}
+.cards{display:grid;gap:28px;perspective:1400px}
+.card{position:relative;overflow:hidden;border-radius:10px;background:#f6e6c4;color:#3b1d10;box-shadow:0 18px 36px rgba(0,0,0,.45);transform-origin:50% 0;will-change:transform}
+.card::before{content:'';position:absolute;left:0;right:0;top:0;height:10px;background-image:var(--phul);background-size:auto 100%;z-index:2}
+.card .pic{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.card .t{padding:20px 22px 22px;text-align:center}
+.card h3{font-family:'Marcellus',serif;font-weight:400;letter-spacing:.1em;text-transform:uppercase;font-size:clamp(21px,5.8vw,26px);line-height:1.25}
+.card .d{font-family:'Marcellus',serif;color:var(--kumkum);letter-spacing:.05em;font-size:18px;margin-top:6px;line-height:1.35}
+.card .w{font-size:18px;line-height:1.4;color:var(--ink-2);margin-top:4px}
+.card .go{display:inline-flex;align-items:center;min-height:46px;margin-top:14px;padding:0 24px;border-radius:999px;background:var(--kumkum);color:#fff4e0;text-decoration:none;font:500 13px/1 'Mulish';letter-spacing:.16em;text-transform:uppercase}
+
+/* ---------- 4. the Anand Karaj ---------- */
+#karaj .h{font-size:clamp(34px,10vw,64px);color:var(--ink)}
+#karaj .bg{will-change:clip-path,transform}
+.detail{margin-top:12px}
+.detail .caps{font-size:clamp(17px,4.8vw,22px);letter-spacing:.16em}
+
+/* ---------- 5. will you come? the Harmandir Sahib at night ---------- */
+#rsvp{min-height:110svh;color:#fbf1de}
+#rsvp .copy{text-shadow:0 2px 16px rgba(5,8,25,.85);padding-top:calc(var(--band) + 16svh)}
+/* a soft night glow behind the words, so they read over the lit temple and its reflection */
+#rsvp .copy::before{content:'';position:absolute;inset:-6% -14% -8%;z-index:-1;border-radius:50%;pointer-events:none;
+  background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(6,8,26,.8) 0%,rgba(6,8,26,.6) 55%,rgba(6,8,26,0) 100%)}
+#rsvp .h{font-size:clamp(30px,9vw,54px);color:#fbf1de}
+#rsvp .mini{color:#f8e2b0}
+#rsvp .lead{color:#fff4de}
+#rsvp .night{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(8,10,30,.72) 0%,rgba(8,10,30,.5) 42%,rgba(8,10,30,.15) 62%,rgba(8,10,30,0) 74%)}
+.swag{position:absolute;left:-2%;right:-2%;top:var(--band);z-index:4;pointer-events:none;transform-origin:50% 0}
+.swag img{width:100%;max-height:16svh;object-fit:contain;object-position:50% 0}
+.rmedal{position:relative;width:clamp(72px,20vw,100px);aspect-ratio:1;margin:0 auto 12px;color:#f3c56b}
+.reply{position:relative;display:inline-block;margin-top:16px;padding:26px 34px 22px;border-radius:24px}
+.reply::before{content:'';position:absolute;inset:-30px -50px;z-index:-1;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(255,206,120,.30),rgba(255,190,90,.12) 55%,rgba(255,190,90,0) 75%)}
+.form{display:inline-flex;align-items:center;min-height:50px;padding:0 30px;border-radius:999px;background:#f3e1b4;color:#3b1d10;text-decoration:none;font:500 14px/1 'Mulish';letter-spacing:.16em;text-transform:uppercase;box-shadow:0 8px 24px rgba(0,0,0,.4),0 0 30px rgba(255,200,110,.35)}
+#rsvp .sign{margin-top:22px;font-style:italic;color:#f6e6c8}
+#rsvp .sign b{display:block;font-family:'AlexBrush',cursive;font-weight:400;font-size:36px;color:#ffd98a;font-style:normal}
+
+[data-reveal]{opacity:0;filter:blur(8px);transform:translateY(16px)}
+.mute{color:#3b1d10;background:#fbf2df;box-shadow:0 4px 14px rgba(0,0,0,.35),0 0 0 1px rgba(184,138,58,.6)}
+@media(max-aspect-ratio:4/3){.mute{top:auto;right:auto;left:12px;bottom:calc(12px + env(safe-area-inset-bottom))}}
+body.locked .mute{display:none}
+/* Punjabi motifs and flower branches on the edges (painted locally): placed by code away from every word and button */
+.prop,.fl{position:absolute;pointer-events:none;z-index:4;will-change:transform}
+.prop img,.fl img{display:block;width:100%;height:auto}
+.fl{width:min(46vw,300px)}
+.fl.bl{left:-6%;bottom:-2%}.fl.br{right:-6%;bottom:-2%;transform:scaleX(-1)}
+.fl.tl{left:-6%;top:-2%;transform:scaleY(-1)}.fl.tr{right:-6%;top:-2%;transform:scale(-1,-1)}
+.fl img{transform-origin:0 100%}
+.gstr{position:absolute;top:var(--band);z-index:3;width:clamp(26px,7vw,46px);pointer-events:none;transform-origin:50% 0}
+.gstr img{width:100%;height:auto;display:block}
+/* falling petals stay in the side gutters, outside the text column */
+.petals{position:fixed;inset:0;z-index:20;pointer-events:none;overflow:hidden}
+.petals img{position:absolute;left:0;top:0;width:18px;height:auto;will-change:transform;opacity:.9}
+
+@media(min-aspect-ratio:4/3){
+  .copy{padding-top:6svh}
+  .two{grid-template-columns:1fr auto 1fr;gap:18px;align-items:start}
+  .two .with{margin:0;line-height:1;font-size:34px;padding-top:.02em}
+  #invite .copy{width:min(100% - 120px,680px)}
+  #story .copy{width:min(100% - 40px,900px)}   /* the book is wider than a text column: its column must hold it, or it runs off to the right */
+  .book{height:calc(min(86vw,860px) * .55 * .75 + 40px);width:min(86vw,860px)}
+  .page{grid-template-columns:1.25fr 1fr;grid-template-rows:1fr;align-items:center}
+  .page img{height:auto}
+  .cards{grid-template-columns:1fr 1fr;gap:34px}
+  .fl{width:min(26vw,380px)}
+  #karaj .copy{width:auto;max-width:560px;display:table;margin:3svh auto 0;padding:14px 34px 14px;border-radius:12px;text-shadow:none;
+    background:rgba(251,242,223,.86);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 10px 30px rgba(60,25,10,.18)}
+  #karaj .mist{display:none}
+  #karaj .h{font-size:clamp(34px,3.6vw,54px)}
+  .petals img{width:22px}
+}
+</style>
+</head>
+<body class="locked">
+<main>
+  <!-- 0. cover: the closed card -> it opens on the north entrance -> the camera pushes into the glowing arch -> the Harmandir Sahib, alive -->
+  <section class="scene" id="cover" data-check="cover">
+    <div class="bg stage" data-layer="scene" data-bleed>
+      <picture class="hero"><source media="(min-aspect-ratio: 4/3)" data-srcset="lib/places/golden/hero_wide.webp"><img data-src="lib/places/golden/hero.webp" alt="The Golden Temple across the sarovar, the couple on the marble walkway"></picture>
+      <picture class="gate" id="gate"><source media="(min-aspect-ratio: 4/3)" srcset="lib/places/golden/gate_wide.webp"><img id="gateImg" src="lib/places/golden/gate.webp" alt="The north entrance of the Golden Temple with its clock tower and open arch"></picture>
+    </div>
+    <img class="couple" id="couple" data-narrow="lib/places/golden/motion/hero_couple_cut.webp" data-wide="lib/places/golden/motion/hero_wide_couple_cut.webp" alt="" aria-hidden="true">
+    <div class="flock" id="flock" data-bleed aria-hidden="true"></div>
+    <div class="bloom" id="bloom" data-bleed aria-hidden="true"></div>
+    <div class="mist top" id="coverMist" data-layer="mist" data-mist-alpha=".88"></div>
+    <div class="copy covercopy" data-layer="type">
+      <div class="mini" data-reveal>Welcome to</div>
+      <h1 class="caps names carved" data-reveal id="cNames"><span id="cB"></span><span class="joint">&amp;</span><span id="cG"></span></h1>
+    </div>
+    <div class="cue" id="cue"><span data-solid>scroll gently</span></div>
+    <div class="card0" id="card0" role="button" tabindex="0" aria-label="Open the wedding card">
+      <div class="flap l"><div class="bt"></div><div class="bb"></div><div class="bs"></div><svg data-line viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg><div class="medal2 m1"><svg data-medal viewBox="-50 -50 100 100" aria-hidden="true"></svg></div><div class="medal2 m2"><svg data-medal viewBox="-50 -50 100 100" aria-hidden="true"></svg></div><div class="shade"></div></div>
+      <div class="flap r"><div class="bt"></div><div class="bb"></div><div class="bs"></div><svg data-line viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg><div class="medal2 m1"><svg data-medal viewBox="-50 -50 100 100" aria-hidden="true"></svg></div><div class="medal2 m2"><svg data-medal viewBox="-50 -50 100 100" aria-hidden="true"></svg></div><div class="shade"></div></div>
+      <div class="sweep" id="sweep"></div>
+      <div class="seal" id="seal"><div class="half h1"><img src="lib/florals/golden/seal_cut.webp" alt=""></div><div class="half h2"><img src="lib/florals/golden/seal_cut.webp" alt=""></div></div>
+      <div class="tapcue" id="tapcue">tap to open</div>
+    </div>
+    <div class="fade" data-layer="fade"></div>
+  </section>
+
+  <!-- 1. the invitation -->
+  <section id="invite" data-check="invite">
+    <div data-layer="back" style="position:absolute;inset:0"></div>
+    <div class="phul top" data-layer="fore" data-bleed></div>
+    <div class="inglow" aria-hidden="true"></div>
+    <div class="archframe" data-layer="fore" data-bleed aria-hidden="true"><svg id="arch" preserveAspectRatio="none"></svg></div>
+    <div class="copy" data-layer="type">
+      <div class="onkar gurmukhi" data-reveal lang="pa" aria-label="Ik Onkar">ੴ</div>
+      <div class="medal" data-reveal><svg class="ring" data-ring viewBox="-50 -50 100 100" aria-hidden="true"></svg><svg data-khanda viewBox="-50 -50 100 100" aria-hidden="true"></svg></div>
+      <div class="elders" data-reveal><span id="gp1"></span><span class="amp">&amp;</span><span id="gp2"></span></div>
+      <p class="lead" data-split id="iInvite"></p>
+      <div class="two" data-reveal>
+        <div class="p"><b class="caps pn shimmer" id="pB"></b><small id="pBpar"></small></div>
+        <div class="with">with</div>
+        <div class="p"><b class="caps pn shimmer" id="pG"></b><small id="pGpar"></small></div>
+      </div>
+      <svg class="gdiv" viewBox="0 0 120 22" data-reveal aria-hidden="true"><path d="M4 11h40M76 11h40" stroke="currentColor" stroke-width="1"/><path d="M60 2c5 4 7 6 7 9s-3 6-7 9c-4-3-7-6-7-9s2-5 7-9z" fill="none" stroke="currentColor"/><circle cx="60" cy="11" r="1.8" fill="currentColor"/><circle cx="48" cy="11" r="1.3" fill="currentColor"/><circle cx="72" cy="11" r="1.3" fill="currentColor"/></svg>
+      <div class="when" data-reveal><div class="caps" id="iDate"></div><div class="lead" id="iPlace"></div></div>
+    </div>
+    <div class="phul bot" data-layer="fade" data-bleed></div>
+  </section>
+
+  <!-- 2. how it began -->
+  <section id="story" data-check="story">
+    <div data-layer="scene" style="position:absolute;inset:0"></div>
+    <div class="copy" data-layer="type">
+      <div class="crest" data-reveal><svg id="crest" viewBox="-60 -60 120 120" aria-hidden="true"></svg></div>
+      <div class="mini" data-split>Air Force meets Army</div>
+      <h2 class="caps wipe" style="margin-top:8px">How it began</h2>
+      <div class="book" id="book" data-layer="fore" data-reveal data-solid></div>
+      <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    </div>
+    <div class="fade" data-layer="fade"></div>
+  </section>
+
+  <!-- 3. the celebrations -->
+  <section id="rituals" data-check="rituals">
+    <div data-layer="scene" style="position:absolute;inset:0"></div>
+    <div class="curtain l" data-bleed aria-hidden="true"></div><div class="curtain r" data-bleed aria-hidden="true"></div>
+    <div class="copy" data-layer="type">
+      <div class="mini" data-split>Two days of celebration</div>
+      <h2 class="caps wipe" style="margin-top:10px">The Celebrations</h2>
+      <div class="motifs" data-reveal data-layer="fore" id="motifs"></div>
+    </div>
+    <div id="days" data-layer="fore"></div>
+    <div class="fade" data-layer="fade"></div>
+  </section>
+
+  <!-- 4. the Anand Karaj -->
+  <section class="scene" id="karaj" data-check="karaj">
+    <div class="bg" data-layer="scene" data-bleed><img data-later="lib/places/golden/karaj.webp" data-wide="lib/places/golden/karaj_wide.webp" id="karajImg" alt="The couple seated before the Guru Granth Sahib under the palki at their Anand Karaj" decoding="async"></div>
+    <div class="mist center" data-layer="mist" data-mist-alpha=".88"></div>
+    <div class="copy" data-layer="type">
+      <div class="mini" data-split>Laavan Phere</div>
+      <h2 class="caps h wipe" style="margin-top:8px">Anand Karaj</h2>
+      <svg class="gdiv" viewBox="0 0 120 22" data-reveal aria-hidden="true"><path d="M4 11h40M76 11h40" stroke="currentColor" stroke-width="1"/><path d="M60 2c5 4 7 6 7 9s-3 6-7 9c-4-3-7-6-7-9s2-5 7-9z" fill="none" stroke="currentColor"/><circle cx="60" cy="11" r="1.8" fill="currentColor"/></svg>
+      <div class="detail" data-reveal><div class="caps" id="kDate"></div><div class="lead" id="kTime"></div></div>
+    </div>
+    <div class="fade" data-layer="fade"></div>
+  </section>
+
+  <!-- 5. will you come? the temple at night -->
+  <section class="scene" id="rsvp" data-check="rsvp" data-last="1">
+    <div class="bg" data-layer="scene" data-bleed><img data-later="lib/places/golden/night.webp" data-wide="lib/places/golden/night_wide.webp" id="nightImg" data-alive="night" alt="The Golden Temple lit gold at night with floating diyas on the sarovar" decoding="async"></div>
+    <div class="night" data-layer="mist" data-mist-alpha=".72" data-mist-dir="down" data-mist-color="#080a1e"></div>
+    <div class="phul top" data-layer="fore" data-bleed></div>
+    <div class="swag" id="swag" data-bleed><img data-later="lib/florals/golden/garland_marigold_cut.webp" alt=""></div>
+    <div class="copy" data-layer="type">
+      <div class="rmedal" data-reveal><svg class="ring" data-ring viewBox="-50 -50 100 100" aria-hidden="true"></svg><svg data-khanda viewBox="-50 -50 100 100" aria-hidden="true"></svg></div>
+      <div class="mini" data-split>Kindly reply</div>
+      <h2 class="caps h wipe" style="margin-top:10px">Will you come?</h2>
+      <p class="lead" data-split id="rBy"></p>
+      <div class="reply" data-reveal>
+        <a class="form" id="rForm" data-solid target="_blank" rel="noopener">Reply on the form</a>
+        <div class="sign">With love,<b id="sign"></b></div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<button class="mute" id="mute" aria-label="Mute music">
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+  <svg class="offi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
+</button>
+
+<script src="lib/code/gsap.min.js"></script>
+<script src="lib/code/ScrollTrigger.min.js"></script>
+<script src="lib/code/kit.js?v=5"></script>
+<script src="lib/code/alive.js?v=21"></script>
+<script>if (/[?&]check=1/.test(location.search)) document.write('<script src="lib/code/' + 'checker.js?v=4"><\/script>');   /* dev only: never bundled */</script>
+<script>
+/* ===================== TEMPLATE CONFIG ===================== */
+const L = 'lib/';
+const CONFIG = {
+  bride: 'Namita', groom: 'Jaiveer',
+  date: '2027-02-07T10:30:00+05:30', timeZone: 'Asia/Kolkata',
+  elders: ['Late S. Gurdarshan Singh Bhatia & Late Sdn. Harbhajan Kaur', 'Late Dr. Chandra Padmanaban'],
+  invite: 'cordially invite you to the wedding festivities of their beloved granddaughter',
+  brideFull: 'Namita Bhatia', brideParents: 'D/o Gp Capt GS Bhatia (Retd) & Wg Cdr Shubapriya Bhatia (Retd)',
+  groomFull: 'Maj Jaiveer Singh Bajwa', groomParents: 'S/o Col KS Bajwa (Retd) & Mrs Diljit Bajwa',
+  when: 'Sunday, 7 February 2027 · morning', place: 'Air Force Auditorium, Lawn 1, New Delhi',
+  story: [   /* placeholder paintings: swap img for the couple's own photos */
+    { img: L + 'characters/outfits/golden/story_school.webp', title: 'Same school, different worlds', text: 'The same school corridors, years ago. They didn’t really know each other; each only knew the other was there.' },
+    { img: L + 'characters/outfits/golden/story_paths.webp', title: 'Fifteen years, two paths', text: 'He joined the Indian Army; she went to Australia to study and work. Two very different lives, until destiny brought them together.' },
+    { img: L + 'characters/outfits/golden/story_together.webp', title: 'Then love, then forever', text: 'Love blossomed, and they knew this was their life. Now the Air Force and the Army become one family.' },
+  ],
+  days: [
+    { date: '2027-02-06', venue: 'AAD Mess, Parade Road, Delhi Cantt', events: [
+      { name: 'Sundowner Haldi', time: '3:00 pm', img: L + 'ritual-props/golden/still_haldi.webp', link: '#' },
+      { name: 'Jaggo & Sangeet Night', time: '5:00–7:00 pm onwards', img: L + 'ritual-props/golden/still_sangeet.webp', link: '#' } ] },
+    { date: '2027-02-07', venue: 'Air Force Auditorium, Lawn 1, New Delhi', events: [
+      { name: 'Anand Karaj (Laavan Phere)', time: '10:30 am', img: L + 'ritual-props/golden/still_karaj.webp', link: '#' },
+      { name: 'Grand Reception', time: '7:00 pm onwards', img: L + 'ritual-props/golden/still_reception.webp', link: '#' } ] },
+  ],
+  karaj: { title: 'Sunday, 7 February', time: '10:30 in the morning' },
+  rsvp: { form: '#', by: 'Kindly let us know if you can join us.' },
+  sign: 'the Bhatia & Bajwa families',
+  music: L + 'music/golden-punjabi.mp3',
+};
+/* ========================================================== */
+gsap.registerPlugin(ScrollTrigger);
+const $ = s => document.querySelector(s), C = CONFIG;
+const wide = matchMedia('(min-aspect-ratio: 4/3)').matches, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const D = (iso, o) => Kit.date(iso.length > 10 ? iso : iso + 'T12:00:00+05:30', C.timeZone, o);
+const PHUL = L + 'florals/golden/phulkari_band.webp', PHULV = L + 'florals/golden/phulkari_band_v.webp', PHULBG = L + 'florals/golden/phulkari.webp';
+const RS = document.documentElement.style;
+RS.setProperty('--phul', `url(${PHUL})`); RS.setProperty('--phulv', `url(${PHULV})`);
+document.querySelectorAll('.phul').forEach(p => p.style.backgroundImage = `url(${PHUL})`);
+const nb = s => s.replace(/ (pm|am|Delhi|morning)\b/g, ' $1');   /* keep times, "New Delhi" and "· morning" together */
+
+/* ---------- fill the words ---------- */
+$('#cB').textContent = C.bride; $('#cG').textContent = C.groom;
+$('#gp1').textContent = C.elders[0]; $('#gp2').textContent = C.elders[1];
+$('#iInvite').textContent = C.invite;
+$('#pB').textContent = C.brideFull; $('#pBpar').textContent = C.brideParents;
+$('#pG').textContent = C.groomFull; $('#pGpar').textContent = C.groomParents;
+$('#iDate').textContent = nb(C.when); $('#iPlace').textContent = nb(C.place);
+$('#kDate').textContent = C.karaj.title; $('#kTime').textContent = C.karaj.time;
+$('#rBy').textContent = C.rsvp.by; $('#rForm').href = C.rsvp.form; $('#sign').textContent = C.sign;
+
+/* ---------- the Khanda, drawn exactly in code and kept upright: the double-edged khanda, the chakkar, two kirpans crossing beneath ---------- */
+const GOLD = id => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe7a6"/><stop offset=".45" stop-color="#d6a84e"/><stop offset=".7" stop-color="#b88a3a"/><stop offset="1" stop-color="#7a5520"/></linearGradient></defs>`;
+function khandaSVG(id) {
+  const kirpan = `<path d="M3 27 C-14 32 -33 24 -40 4 C-42 -6 -41 -14 -38 -20 C-35 -9 -30 2 -22 9 C-14 16 -5 20 3 21 Z"/>
+    <path d="M1 18.5 L6 29.5" stroke="#6e4a18" stroke-width="5.6" stroke-linecap="round"/><path d="M1 18.5 L6 29.5" stroke="url(#${id})" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M6.5 30 L12 41" stroke="#6e4a18" stroke-width="3.6" stroke-linecap="round"/><path d="M6.5 30 L12 41" stroke="url(#${id})" stroke-width="2.4" stroke-linecap="round"/><circle cx="12.8" cy="42.4" r="2.8"/>`;
+  return `${GOLD(id)}<g fill="url(#${id})" stroke="#6e4a18" stroke-width=".6" stroke-linejoin="round">
+    <g>${kirpan}</g><g transform="scale(-1 1)">${kirpan}</g>
+    <path fill-rule="evenodd" d="M0 -22 A22 22 0 1 1 0 22 A22 22 0 1 1 0 -22 Z M0 -16.5 A16.5 16.5 0 1 0 0 16.5 A16.5 16.5 0 1 0 0 -16.5 Z"/>
+    <path d="M0 -46 L5.2 -36 L5.2 17 L-5.2 17 L-5.2 -36 Z"/><path d="M0 -42 V15" stroke="#6e4a18" stroke-width=".7" fill="none"/>
+    <path d="M-12 17 H12 a2 2 0 0 1 0 4 H-12 a2 2 0 0 1 0 -4 Z"/><rect x="-2.6" y="21" width="5.2" height="9" rx="1.4"/><circle cx="0" cy="32.5" r="3.4"/></g>`;
+}
+/* the Khanda stays upright; a ring of phulkari flowers turns around it, always */
+function ringSVG() {
+  let f = ''; for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2, x = Math.cos(a) * 44, y = Math.sin(a) * 44;
+    f += `<g transform="translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${(a * 180 / Math.PI).toFixed(1)})"><path d="M0 -3 L1.2 0 L0 3 L-1.2 0 Z M-3 0 L0 -1.2 L3 0 L0 1.2 Z" fill="currentColor"/></g>`; }
+  return `<circle r="40" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="1 3" stroke-linecap="round"/><circle r="48" fill="none" stroke="currentColor" stroke-width=".5" opacity=".7"/>${f}`;
+}
+document.querySelectorAll('svg[data-khanda]').forEach((s, i) => { s.innerHTML = khandaSVG('kg' + i); });
+document.querySelectorAll('svg[data-ring]').forEach((s, i) => { s.innerHTML = ringSVG(); Kit.spin(s, 60, { scrollBoost: 1, dir: i % 2 ? -1 : 1 }); });
+
+/* ---------- the crest: a swept-wing fighter jet crossed with an artillery field gun, in a full laurel ---------- */
+(function crest() {
+  const jet = `<path d="M0 -46 C2.2 -42 3.2 -34 3.2 -22 L3.2 -8 L26 12 L26 17 L3.2 8 L3.2 24 L11 33 L11 37 L0 34 L-11 37 L-11 33 L-3.2 24 L-3.2 8 L-26 17 L-26 12 L-3.2 -8 L-3.2 -22 C-3.2 -34 -2.2 -42 0 -46 Z"/>
+    <path d="M0 -36 C1.4 -33 1.8 -29 1.6 -24 L-1.6 -24 C-1.8 -29 -1.4 -33 0 -36 Z" fill="#6e4a18" stroke="none"/>`;
+  const gun = `<rect x="-2.2" y="-44" width="4.4" height="50" rx="1"/><rect x="-3.4" y="-46" width="6.8" height="4.6" rx="1"/><rect x="-5.5" y="4" width="11" height="12" rx="2"/>
+    <circle cx="0" cy="26" r="9" fill="none" stroke-width="2.6" stroke="url(#cg)"/><circle cx="0" cy="26" r="2.2"/>${[0, 60, 120].map(a => `<rect x="-.6" y="17.5" width="1.2" height="17" transform="rotate(${a} 0 26)"/>`).join('')}
+    <path d="M-2 16 L-14 40 L-10 41 L0 20 Z"/>`;
+  let laurel = '';   /* two laurel branches rising from a knot at the bottom up both sides */
+  for (let k = 0; k < 10; k++) { const th = 100 + k * 12, a = th * Math.PI / 180, r = 49 + (k % 2 ? 3 : -3);
+    const x = Math.cos(a) * r, y = Math.sin(a) * r + 2, rot = th + 90 + (k % 2 ? 22 : -22);
+    laurel += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="5.2" ry="2.1" transform="rotate(${rot.toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`
+            + `<ellipse cx="${(-x).toFixed(1)}" cy="${y.toFixed(1)}" rx="5.2" ry="2.1" transform="rotate(${(180 - rot).toFixed(0)} ${(-x).toFixed(1)} ${y.toFixed(1)})"/>`; }
+  const arc = s => `<path d="M${(s * Math.cos(100 * Math.PI / 180) * 49).toFixed(1)} ${(Math.sin(100 * Math.PI / 180) * 49 + 2).toFixed(1)} A49 49 0 0 ${s < 0 ? 0 : 1} ${(s * Math.cos(208 * Math.PI / 180) * 49).toFixed(1)} ${(Math.sin(208 * Math.PI / 180) * 49 + 2).toFixed(1)}" fill="none" stroke="url(#cg)" stroke-width="1.2"/>`;
+  $('#crest').innerHTML = `${GOLD('cg')}<g fill="url(#cg)" stroke="#6e4a18" stroke-width=".6" stroke-linejoin="round">
+    <g>${laurel}${arc(1)}${arc(-1)}</g><circle cx="0" cy="51" r="2.6"/>
+    <g transform="rotate(-40) translate(0 2) scale(.84)">${gun}</g><g transform="rotate(40) translate(0 2) scale(.84)">${jet}</g></g>`;
+})();
+
+/* ---------- the gold temple arch around the invitation: a pointed outer line, a scalloped inner line, gold ---------- */
+function drawArch() {
+  const s = $('#arch'), r = s.getBoundingClientRect(); if (!r.width) return; const W = r.width, H = r.height; s.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const top = Math.min(W * .42, H * .24), sp = top * .9;
+  const sc = (x0, y0, x1, y1, n) => { let d = ''; for (let i = 1; i <= n; i++) { const xa = x0 + (x1 - x0) * i / n, ya = y0 + (y1 - y0) * i / n, xm = x0 + (x1 - x0) * (i - .5) / n, ym = y0 + (y1 - y0) * (i - .5) / n;
+      const nx = -(y1 - y0), ny = (x1 - x0), L2 = Math.hypot(nx, ny); d += ` Q${(xm + nx / L2 * 8).toFixed(1)} ${(ym + ny / L2 * 8).toFixed(1)} ${xa.toFixed(1)} ${ya.toFixed(1)}`; } return d; };
+  const outer = `M8 ${H - 4} V${sp} Q8 ${top * .25} ${W / 2} 6 Q${W - 8} ${top * .25} ${W - 8} ${sp} V${H - 4}`;
+  const inner = `M20 ${H - 4} V${sp + 6}` + sc(20, sp + 6, W / 2, 22, 8) + sc(W / 2, 22, W - 20, sp + 6, 8) + ` V${H - 4}`;
+  s.innerHTML = `<defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c779"/><stop offset=".5" stop-color="#b88a3a"/><stop offset="1" stop-color="#d9b25e"/></linearGradient></defs>
+    <path d="${outer}" fill="none" stroke="url(#ag)" stroke-width="3"/><path d="${outer}" fill="none" stroke="#fff4d6" stroke-width=".8" opacity=".7" transform="translate(0 1.5)"/>
+    <path d="${inner}" fill="none" stroke="url(#ag)" stroke-width="1.4" opacity=".85"/>
+    <circle cx="${W / 2}" cy="6" r="4" fill="url(#ag)"/><path d="M${W / 2} 6 v-6" stroke="#b88a3a" stroke-width="1.6"/>`;
+  const p = s.querySelectorAll('path'); p.forEach(e => { const l = e.getTotalLength(); e.style.strokeDasharray = l; e.style.strokeDashoffset = drawArch.done ? 0 : l; });
+}
+/* gold line work on the card flaps: a triple rule with a dotted zari line and corner flourishes */
+document.querySelectorAll('svg[data-line]').forEach(s => { s.innerHTML = `<rect x="1" y="1" width="98" height="98" fill="none" stroke="currentColor" stroke-width="2.2" vector-effect="non-scaling-stroke"/>
+  <rect x="3.2" y="2.2" width="93.6" height="95.6" fill="none" stroke="currentColor" stroke-width=".8" vector-effect="non-scaling-stroke" opacity=".85"/>
+  <rect x="5.4" y="3.4" width="89.2" height="93.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".9"/>
+  ${[[5.4, 3.4], [94.6, 3.4], [5.4, 96.6], [94.6, 96.6]].map(([x, y]) => `<path d="M${x - 2.4} ${y} L${x} ${y - 1.3} L${x + 2.4} ${y} L${x} ${y + 1.3} Z" fill="currentColor"/>`).join('')}`; });
+/* an embossed gold phulkari medallion on each panel: an eight-pointed bagh star in rings of petals */
+document.querySelectorAll('svg[data-medal]').forEach((s, i) => { const id = 'mg' + i; let pet = '', dots = '';
+  for (let k = 0; k < 8; k++) pet += `<path d="M0 -44 L7 -28 L0 -14 L-7 -28 Z" transform="rotate(${k * 45})"/><path d="M0 -30 L4 -22 L0 -16 L-4 -22 Z" transform="rotate(${k * 45 + 22.5})" opacity=".85"/>`;
+  for (let k = 0; k < 24; k++) { const a = k / 24 * Math.PI * 2; dots += `<circle cx="${(Math.cos(a) * 47).toFixed(1)}" cy="${(Math.sin(a) * 47).toFixed(1)}" r="1.3"/>`; }
+  s.innerHTML = `<defs><radialGradient id="${id}" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#fff2c0"/><stop offset=".45" stop-color="#e2b25a"/><stop offset=".8" stop-color="#b07e30"/><stop offset="1" stop-color="#7a5218"/></radialGradient></defs>
+    <g fill="url(#${id})" stroke="#6a4512" stroke-width=".5">${pet}${dots}<circle r="12" fill="none" stroke="url(#${id})" stroke-width="2.6"/><circle r="6.5"/>
+    <circle r="40" fill="none" stroke="url(#${id})" stroke-width="1.1"/></g>`; });
+/* the slow light sweep across the waiting card */
+(function sweep() { if (reduce) return; const el = $('#sweep'), o = { x: -120 };
+  gsap.to(o, { x: 330, duration: 3.4, ease: 'sine.inOut', repeat: -1, repeatDelay: 2.6, onUpdate: () => el.style.setProperty('--sx', o.x + '%') }); })();
+
+/* ---------- 0. the opening: the card opens, the camera pushes into the glowing arch, the light blooms, the painting comes alive ---------- */
+let livePromise = null, liveReady = false;
+$('#couple').src = wide ? $('#couple').dataset.wide : $('#couple').dataset.narrow;   /* only the cut-out this screen needs */
+$('#cover .hero').style.opacity = 0;
+const ALIVE_HERO = wide
+  ? { image: L + 'places/golden/motion/hero_wide_plate_blend.webp', mask: L + 'places/golden/motion/hero_wide.png?v=1', horizon: .55, waterAmp: 0, clouds: 0, hold: true }
+  : { image: L + 'places/golden/motion/hero_plate_blend.webp', mask: L + 'places/golden/motion/hero.png?v=1', horizon: .51, waterAmp: 0, clouds: 0, hold: true };
+function loadHero() { if (loadHero.done) return; loadHero.done = true;   /* the still painting is only the safety net under the living canvas */
+  document.querySelectorAll('#cover .hero [data-srcset]').forEach(s => s.srcset = s.dataset.srcset); const i = $('#cover .hero img'); i.src = i.dataset.src; }
+function startLive() { if (livePromise) return livePromise;
+  livePromise = Kit.alive($('#cover .stage'), { ...ALIVE_HERO, before: $('#gate') });
+  livePromise.then(cv => { liveReady = !!cv; if (!cv) loadHero(); }); setTimeout(() => { if (!liveReady) loadHero(); }, 8000); return livePromise; }
+/* the living painting is prepared while the guest looks at the card (no films any more, so nothing heavy competes with it) */
+addEventListener('load', () => { try { startLive(); } catch (e) {} });
+function wake(delay = 0) {   /* the sarovar and the clouds ease in, so the painting comes alive instead of switching on */
+  if (wake.done || !livePromise) return; wake.done = true;
+  livePromise.then(cv => { if (!cv || !cv.__set) return; const u = { a: 0 };
+    gsap.to(u, { a: 1, duration: 2.8, delay, ease: 'sine.inOut', onUpdate: () => { cv.__set('waterAmp', 2.4 * u.a); cv.__set('clouds', .8 * u.a); } }); }); }
+function revealWelcome() { if (revealWelcome.done) return; revealWelcome.done = true;
+  fitGlows(); gsap.to('#coverMist', { opacity: 1, duration: 1.2 });
+  document.querySelectorAll('#cover [data-reveal]').forEach((el, i) => gsap.to(el, { opacity: 1, filter: 'blur(0px)', y: 0, duration: 1.1, delay: i * .25 }));
+  gsap.fromTo('#cNames', { backgroundPosition: '100% 0' }, { backgroundPosition: '0% 0', duration: 2.2, delay: .9, ease: 'power2.inOut' });
+  gsap.to('#cue', { opacity: 1, duration: 1, delay: 1.8 }); }
+function unlock() { if (unlock.done) return; unlock.done = true;
+  document.querySelectorAll('main img[data-later]').forEach(i => { i.src = i.dataset.later; i.removeAttribute('data-later'); });   /* the sections below load only now */
+  $('#cover').style.minHeight = innerHeight + 'px'; document.body.classList.remove('locked'); scrollTo(0, 0); ScrollTrigger.refresh(); fitGlows(); drawArch(); placeAll(); startPetals(); }
+/* where the glowing arch sits on screen (object-fit: cover maths), so the camera pushes into it whatever the screen shape */
+function archPoint() {
+  const im = $('#gateImg'), box = $('#cover'), W = box.clientWidth, H = box.clientHeight;
+  const nw = im.naturalWidth || (wide ? 2816 : 1584), nh = im.naturalHeight || (wide ? 1584 : 2816), k = Math.max(W / nw, H / nh);
+  const [fx, fy] = wide ? [.5, .8] : [.518, .74];   /* measured on the paintings: the centre of the glowing opening */
+  return [(W - nw * k) / 2 + fx * nw * k, (H - nh * k) / 2 + fy * nh * k];
+}
+function showHero() { if (showHero.done) return; showHero.done = true;
+  if (!liveReady) { loadHero(); $('#cover .hero').style.opacity = 1; } else $('#cover .hero').remove();   /* the living canvas covers it: never download it */
+  $('#couple').style.opacity = 1;
+  if (livePromise) livePromise.then(cv => { if (cv) { cv.style.transition = 'none'; cv.style.opacity = 1; } });
+  $('#gate').style.visibility = 'hidden';
+  if (!reduce) { gsap.to('#couple', { yPercent: -6, scale: 1.04, ease: 'none', transformOrigin: '50% 100%', scrollTrigger: { trigger: '#cover', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('#cover .stage canvas', { yPercent: -2, ease: 'none', scrollTrigger: { trigger: '#cover', start: 'top top', end: 'bottom top', scrub: true } }); }
+}
+function enter() {   /* named for the screenshot harness */
+  if (enter.done) return; enter.done = true;
+  const [ax, ay] = archPoint(), W = $('#cover').clientWidth, H = $('#cover').clientHeight, R = Math.hypot(Math.max(ax, W - ax), Math.max(ay, H - ay)) * 2.4 / 10;
+  gsap.set('#bloom', { x: ax, y: ay, scale: .2, opacity: 0 });
+  const tl = gsap.timeline();
+  /* the wax seal is pressed, cracks along the seam and its two halves fall away; then the card's panels swing open */
+  tl.to('#seal', { scale: .94, duration: .16, ease: 'power2.out' }, 0).to('#tapcue', { opacity: 0, duration: .3 }, 0)
+    .to('#seal .h1', { xPercent: -60, yPercent: 60, rotation: -30, opacity: 0, duration: 1.0, ease: 'power2.in' }, .2)
+    .to('#seal .h2', { xPercent: 60, yPercent: 70, rotation: 32, opacity: 0, duration: 1.0, ease: 'power2.in' }, .2)
+    .to('.flap.l', { rotationY: -112, duration: 1.5, ease: 'power3.inOut' }, .55)
+    .to('.flap.r', { rotationY: 112, duration: 1.5, ease: 'power3.inOut' }, .55)
+    .to('.flap .shade', { opacity: .55, duration: 1.5, ease: 'power2.in' }, .55)
+    .add(() => { $('#card0').style.display = 'none'; }, 2.05)
+    /* the slow push into the glowing arch */
+    .to('#gate', { scale: wide ? 2.8 : 2.4, transformOrigin: `${ax}px ${ay}px`, duration: 2.4, ease: 'power2.in' }, 1.6)
+    .to('#bloom', { opacity: 1, scale: R, duration: 1.7, ease: 'power2.in' }, 2.3)
+    .add(showHero, 4.1)
+    .to('#bloom', { opacity: 0, duration: 1.6, ease: 'sine.out' }, 4.2)
+    .add(() => { wake(); startBirds(); revealWelcome(); }, 4.3)
+    .add(unlock, 5.2);
+}
+/* painted pigeons cross the sky; each wing is one half of the cut-out, folding toward the body */
+function startBirds() { if (startBirds.done || reduce) return; startBirds.done = true;
+  const box = $('#flock'), band = wide ? [.16, .3] : [.2, .32];
+  function fly() {
+    const b = document.createElement('div'); b.className = 'bird';
+    b.innerHTML = `<img class="wl" src="${L}florals/golden/bird_l.png" alt=""><img class="wr" src="${L}florals/golden/bird_r.png" alt="">`; box.appendChild(b);
+    const W = box.clientWidth, H = box.clientHeight, dir = Math.random() < .6 ? 1 : -1, sc = gsap.utils.random(.55, 1.05), y0 = H * gsap.utils.random(...band), dur = gsap.utils.random(11, 17);
+    gsap.set(b, { x: dir > 0 ? -50 : W + 20, y: y0, scale: sc, rotation: dir * gsap.utils.random(-4, 2) });
+    gsap.to(b.querySelectorAll('img'), { scaleX: .35, scaleY: .85, duration: gsap.utils.random(.16, .22), repeat: -1, yoyo: true, ease: 'sine.inOut' });
+    gsap.to(b, { x: dir > 0 ? W + 20 : -50, duration: dur, ease: 'none', onComplete: () => { gsap.killTweensOf(b.querySelectorAll('img')); b.remove(); setTimeout(fly, gsap.utils.random(1500, 5000)); } });
+    gsap.to(b, { y: y0 - H * gsap.utils.random(.02, .06), duration: dur, ease: 'sine.inOut' });
+  }
+  [0, 1, 2, 3].forEach(i => setTimeout(fly, i * gsap.utils.random(600, 1600)));
+}
+function forceOpen() {   /* last resort: whatever the browser blocks, the card gives way to the sarovar */
+  try { $('#card0').style.display = 'none'; $('#bloom').style.display = 'none'; } catch (e) {}
+  try { startLive(); showHero(); } catch (e) {}
+  try { startBirds(); wake(); } catch (e) {}
+  try { revealWelcome(); } catch (e) {}
+  document.querySelectorAll('#cover [data-reveal]').forEach(el => { el.style.opacity = 1; el.style.filter = 'none'; el.style.transform = 'none'; });
+  unlock();
+}
+/* one player that loops (iOS ignores audio.volume, so a two-player crossfade would overlap at full volume) */
+let music = null;
+if (C.music) { const a = new Audio(C.music), btn = $('#mute'); a.loop = true; a.preload = 'auto'; a.volume = .5; let on = false;
+  const set = () => { btn.classList.toggle('off', a.muted); btn.setAttribute('aria-label', a.muted ? 'Play music' : 'Mute music'); };
+  btn.addEventListener('click', () => { a.muted = !a.muted; if (!a.muted && a.paused) a.play().catch(() => {}); set(); });
+  addEventListener('pointerdown', () => { if (on && a.paused && !a.muted) a.play().catch(() => {}); });
+  music = { start() { on = true; a.play().catch(() => {}); set(); } };
+} else $('#mute').style.display = 'none';
+const open = () => { if (open.done) return; open.done = true;
+  setTimeout(() => { if (document.body.classList.contains('locked')) forceOpen(); }, 12000);   /* plain timer: always opens */
+  try { startLive(); } catch (e) { console.error(e); }
+  try { enter(); } catch (e) { console.error(e); forceOpen(); }
+  try { music && music.start(); } catch (e) { console.error(e); }
+};
+$('#card0').addEventListener('click', open);
+$('#card0').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+
+/* ---------- glows that fit their text and stop just below it ---------- */
+function fitGlows() {
+  document.querySelectorAll('.scene').forEach(sec => {
+    const m = sec.querySelector('.mist.top, .mist.center'), copy = sec.querySelector('.copy'); if (!m || !copy) return;
+    const sr = sec.getBoundingClientRect(), cr = copy.getBoundingClientRect(); if (!sr.height) return;
+    const kids = [...copy.children].filter(k => k.offsetParent); if (!kids.length) return;
+    const top = Math.min(...kids.map(k => k.getBoundingClientRect().top)), bot = Math.max(...kids.map(k => k.getBoundingClientRect().bottom));
+    const cy = ((top + bot) / 2 - sr.top) / sr.height, ry = Math.min(.48, ((bot - top) / sr.height) * .82 + .06);
+    const rx = Math.min(1, cr.width / sr.width * .72 + .16), a = Math.min(.96, +(m.dataset.mistAlpha || .9) + (wide ? .05 : 0));
+    const cx = ((cr.left + cr.right) / 2 - sr.left) / sr.width;
+    m.style.background = `radial-gradient(ellipse ${rx * 100}% ${ry * 100}% at ${cx * 100}% ${cy * 100}%,rgba(251,242,223,${a}) 0%,rgba(251,242,223,${a * .82}) 50%,rgba(251,242,223,0) 100%)`;
+    const cut = bot - sr.top + 2, end = cut + 22;
+    m.style.webkitMaskImage = m.style.maskImage = `linear-gradient(to bottom,#000 ${cut}px,transparent ${end}px)`;
+    Object.assign(m.dataset, { mistCy: cy.toFixed(3), mistRy: ry.toFixed(3), mistRx: rx.toFixed(3), mistCut: (end / sr.height).toFixed(3) });
+  });
+}
+addEventListener('load', fitGlows); addEventListener('resize', fitGlows); document.fonts && document.fonts.ready.then(fitGlows);
+if (wide) $('#karaj .copy').setAttribute('data-solid', '');   /* desktop: the text sits on its own plaque */
+document.querySelectorAll('#cover [data-reveal]').forEach(el => { el.style.opacity = 0; });
+if (wide) { $('#karajImg').dataset.later = $('#karajImg').dataset.wide; $('#nightImg').dataset.later = $('#nightImg').dataset.wide; }
+
+/* ---------- 4/5. living stills: the sarovar shimmers and the diyas flicker at night ---------- */
+const ALIVE = { night: { m: { image: L + 'places/golden/night.webp', mask: L + 'places/golden/motion/night.webp?v=1', horizon: .575, waterAmp: 1.6, flameWarp: .35 },
+                         d: { image: L + 'places/golden/night_wide.webp', mask: L + 'places/golden/motion/night_wide.webp?v=1', horizon: .625, waterAmp: 1.6, flameWarp: .35 } } };
+document.querySelectorAll('img[data-alive]').forEach(img => {
+  const o = ALIVE[img.dataset.alive][wide ? 'd' : 'm'], box = img.closest('.bg'); let started = false;
+  new IntersectionObserver(([e]) => { if (e.isIntersecting && !started && unlock.done) { started = true; try { Kit.alive(box, o); } catch (er) {} } }, { rootMargin: '60% 0px' }).observe(box);
+});
+
+/* ---------- 2. story: the pages turn with the scroll while the book holds still ---------- */
+$('#book').innerHTML = C.story.slice().reverse().map((s, i) => `<article class="page" style="z-index:${i + 1}"><img data-later="${s.img}" alt="" decoding="async"><span class="no">${['I', 'II', 'III'][C.story.length - 1 - i]}</span><p><b>${s.title}</b>${s.text}</p></article>`).join('');
+const pages = [...document.querySelectorAll('.page')].reverse();
+(function turnPages() {
+  const dots = [...document.querySelectorAll('#dots i')], mark = k => dots.forEach((d, i) => d.classList.toggle('on', i === k));
+  if (reduce) return;
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '#story', start: 'top top', end: () => '+=' + innerHeight * 1.8, pin: true, scrub: .6, anticipatePin: 1,
+    onUpdate: s => mark(Math.min(2, Math.floor(s.progress * 2.2))) } });
+  pages.slice(0, -1).forEach((p, i) => tl.to(p, { rotationY: -180, ease: 'power2.inOut', duration: 1 }, i * 1.2).set(p, { pointerEvents: 'none' }));
+  tl.to({}, { duration: .4 });
+})();
+
+/* ---------- 3. the celebrations: four big cards, each with its own painting ---------- */
+$('#motifs').innerHTML = [[L + 'ritual-props/golden/still_mehndi.webp', 'Mehndi', ''], [L + 'ritual-props/golden/still_jaggo.webp', 'The jaggo', ''], [L + 'florals/golden/kaleere_cut.webp', 'Chooda and kaleere', 'cut']]
+  .map(([s, a, c]) => `<div class="m ${c}"><img data-later="${s}" alt="${a}"></div>`).join('');
+$('#days').innerHTML = C.days.map(d => `<div class="day"><div class="dayhead" data-reveal><div class="caps">${D(d.date, { weekday: 'long', day: 'numeric', month: 'long' })}</div><div class="where">${nb(d.venue)}</div></div>
+  <div class="cards">${d.events.map(e => `<article class="card" data-solid><div class="pic" data-bleed><img data-later="${e.img}" alt="${e.name}" decoding="async"></div>
+  <div class="t"><h3>${e.name}</h3><div class="d">${D(d.date, { weekday: 'short', day: 'numeric', month: 'short' })} · ${nb(e.time)}</div><div class="w">${nb(d.venue)}</div><a class="go" href="${e.link}">Details</a></div></article>`).join('')}</div></div>`).join('');
+
+/* ---------- motion kit: text that appears, things that turn, things that answer the scroll ---------- */
+Kit.splitReveal('[data-split].mini', { by: 'char', stagger: .018, y: 100, rot: 0 });
+Kit.splitReveal('.lead[data-split]', { by: 'word', stagger: .025, y: 90, rot: 0 });
+document.querySelectorAll('[data-reveal]').forEach(el => { if (el.closest('#cover')) return;
+  gsap.to(el, { opacity: 1, filter: 'blur(0px)', y: 0, duration: 1.1, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }); });
+/* headings: a masked wipe, left to right, scrubbed by the scroll */
+document.querySelectorAll('.wipe').forEach(h => gsap.to(h, { clipPath: 'inset(0 0% 0 0)', ease: 'none', scrollTrigger: { trigger: h, start: 'top 92%', end: 'top 62%', scrub: .5 } }));
+/* the names on the invitation: a gold shimmer passes across them, again and again */
+gsap.fromTo('.shimmer', { backgroundPosition: '100% 0' }, { backgroundPosition: '0% 0', duration: 2.6, ease: 'sine.inOut', repeat: -1, repeatDelay: 2.2, scrollTrigger: { trigger: '#invite', start: 'top 70%', toggleActions: 'play pause resume pause' } });
+/* scrubbed depth on the painted scenes */
+document.querySelectorAll('.scene:not(#cover) .bg').forEach(bg => gsap.fromTo(bg, { scale: 1.12, yPercent: -3 }, { scale: 1, yPercent: 3, ease: 'none', scrollTrigger: { trigger: bg.closest('section'), start: 'top bottom', end: 'bottom top', scrub: true } }));
+/* the Anand Karaj opens through a temple-arch shaped window as it arrives */
+gsap.fromTo('#karaj .bg', { clipPath: 'ellipse(45% 32% at 50% 100%)' }, { clipPath: 'ellipse(120% 140% at 50% 100%)', ease: 'none', scrollTrigger: { trigger: '#karaj', start: 'top bottom', end: 'top 25%', scrub: .6 } });
+gsap.fromTo('#karaj .copy', { autoAlpha: 0 }, { autoAlpha: 1, ease: 'none', scrollTrigger: { trigger: '#karaj', start: 'top 50%', end: 'top 25%', scrub: .4 } });
+/* the celebrations: two phulkari curtains part */
+gsap.to('.curtain.l', { xPercent: -102, ease: 'none', scrollTrigger: { trigger: '#rituals', start: 'top 85%', end: 'top 5%', scrub: .6 } });
+gsap.to('.curtain.r', { xPercent: 102, ease: 'none', scrollTrigger: { trigger: '#rituals', start: 'top 85%', end: 'top 5%', scrub: .6 } });
+/* the gold arch draws itself around the invitation as it arrives */
+drawArch();
+ScrollTrigger.create({ trigger: '#invite', start: 'top 70%', once: true, onEnter: () => { drawArch.done = true; gsap.to('#arch path', { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut', stagger: .3 }); } });
+addEventListener('resize', drawArch);
+gsap.fromTo('#book', { rotationX: 18, y: 40 }, { rotationX: 0, y: 0, ease: 'none', transformPerspective: 1200, scrollTrigger: { trigger: '#story', start: 'top bottom', end: 'top top', scrub: true } });
+gsap.fromTo('#crest', { rotation: -30, scale: .8 }, { rotation: 0, scale: 1, ease: 'none', scrollTrigger: { trigger: '#story', start: 'top bottom', end: 'top 30%', scrub: true } });
+/* every card turns in the same way, its painting drifting inside its frame */
+gsap.utils.toArray('.card').forEach(c => { gsap.fromTo(c, { rotationX: -50, y: 90, opacity: 0, transformPerspective: 1200 }, { rotationX: 0, y: 0, opacity: 1, ease: 'power2.out', scrollTrigger: { trigger: c, start: 'top 98%', end: 'top 60%', scrub: .6 } });
+  gsap.fromTo(c.querySelector('.pic img'), { scale: 1.15, yPercent: -4 }, { scale: 1, yPercent: 4, ease: 'none', scrollTrigger: { trigger: c, start: 'top bottom', end: 'bottom top', scrub: true } }); });
+gsap.utils.toArray('.motifs .m').forEach((m, i) => gsap.fromTo(m, { rotation: i % 2 ? 40 : -40, scale: .6 }, { rotation: 0, scale: 1, ease: 'none', scrollTrigger: { trigger: '#motifs', start: 'top bottom', end: 'top 55%', scrub: true } }));
+/* the marigold swag drops in and sways with the scroll speed */
+gsap.fromTo('#swag', { yPercent: -110 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '#rsvp', start: 'top 95%', end: 'top 35%', scrub: .8 } });
+ScrollTrigger.create({ trigger: '#rsvp', start: 'top bottom', end: 'bottom top', onUpdate: s => gsap.to('#swag', { rotation: gsap.utils.clamp(-1, 1, s.getVelocity() / 2000) * 2.5, duration: .6, overwrite: 'auto' }) });
+
+/* ---------- flowers and Punjabi motifs on the edges: branches grow from the corners, strings and kaleere hang from the bands ---------- */
+const FLORA = {   /* [kind, image, corner]; corners shrink or hide until they touch no words or buttons */
+  invite: [['str', L + 'florals/golden/garland_marigold_v_cut.webp', 'l'], ['str', L + 'florals/golden/garland_marigold_v_cut.webp', 'r'], ['hang', L + 'florals/golden/kaleere_cut.webp', 'l'], ['hang', L + 'florals/golden/kaleere_cut.webp', 'r'],
+           ['fl', L + 'florals/golden/branch_rose_cut.webp', 'bl'], ['fl', L + 'florals/golden/branch_marigold_cut.webp', 'br']],
+  story: [['fl', L + 'florals/golden/branch_marigold_cut.webp', 'bl'], ['fl', L + 'florals/golden/branch_rose_cut.webp', 'tr']],
+  rituals: [['fl', L + 'florals/golden/branch_rose_cut.webp', 'br'], ['fl', L + 'florals/golden/branch_marigold_cut.webp', 'tl']],
+  karaj: [['hang', L + 'florals/golden/garland_rose_cut.webp', 'l'], ['hang', L + 'florals/golden/garland_rose_cut.webp', 'r']],
+  rsvp: [['fl', L + 'florals/golden/branch_rose_cut.webp', 'bl'], ['fl', L + 'florals/golden/branch_marigold_cut.webp', 'br']],
+};
+const TEXTSEL = '.copy > *, .card, .dayhead, .book, .dots, .reply';
+Object.entries(FLORA).forEach(([id, list]) => { const sec = document.getElementById(id);
+  list.forEach(([kind, src, at], i) => { const d = document.createElement('div'); d.dataset.bleed = ''; d.dataset.at = at;
+    d.className = kind === 'fl' ? 'fl ' + at : kind === 'str' ? 'gstr' : 'prop hang'; d.innerHTML = `<img data-later="${src}" alt="">`; sec.appendChild(d);
+    if (reduce) return; const img = d.firstElementChild;
+    if (kind === 'fl') {   /* grows out of its corner, sways gently, and drifts at its own depth with the scroll */
+      gsap.fromTo(img, { scale: .6, rotation: at[1] === 'l' ? -12 : 12, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 1.6, ease: 'power3.out', scrollTrigger: { trigger: sec, start: 'top 75%', once: true } });
+      gsap.to(img, { rotation: i % 2 ? 2.5 : -2.5, duration: 4 + i, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 1.6 });
+      gsap.fromTo(d, { yPercent: 12 }, { yPercent: -12, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: true } });
+    } else {   /* strings and kaleere swing from their band, harder when the guest scrolls fast */
+      gsap.to(d, { rotation: i % 2 ? 2.5 : -2.5, transformOrigin: '50% 0', duration: 3 + i * .7, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+      ScrollTrigger.create({ trigger: sec, start: 'top bottom', end: 'bottom top', onUpdate: s => gsap.to(img, { rotation: gsap.utils.clamp(-1, 1, s.getVelocity() / 1800) * 8, transformOrigin: '50% 0', duration: .6, overwrite: 'auto' }) });
+    } }); });
+/* layout boxes, not painted ones: scroll animations (cards turning in, branches drifting) must not fool the test, so boxes come from offsets */
+function lbox(el, sec) { let x = 0, y = 0, e = el; while (e && e !== sec) { x += e.offsetLeft; y += e.offsetTop; e = e.offsetParent; }
+  return { left: x, top: y, right: x + el.offsetWidth, bottom: y + el.offsetHeight }; }
+function placeAll() {
+  Object.keys(FLORA).forEach(id => { const sec = document.getElementById(id); if (!sec.offsetHeight) return; const SW = sec.offsetWidth, SH = sec.offsetHeight;
+    const rs = [...sec.querySelectorAll(TEXTSEL)].filter(t => t.offsetParent).map(t => lbox(t, sec));
+    sec.querySelectorAll('.swag').forEach(g => rs.push({ left: 0, right: SW, top: 0, bottom: g.offsetTop + g.offsetHeight }));
+    const hits = (r, pad) => rs.some(t => r.left < t.right + pad && r.right > t.left - pad && r.top < t.bottom + pad && r.bottom > t.top - pad);
+    const bandH = (sec.querySelector('.phul.top') || { offsetHeight: 0 }).offsetHeight;
+    /* corner branches: shrink step by step until the painted part, over its whole scroll drift (±12 %), touches nothing; hide if it never fits */
+    sec.querySelectorAll('.fl').forEach(el => { el.style.display = ''; el.style.width = ''; const base = el.offsetWidth;
+      for (let k = 1; k >= .4; k -= .1) { el.style.width = base * k + 'px'; const r = lbox(el, sec), ih = el.firstElementChild.offsetHeight || (r.bottom - r.top), w = r.right - r.left;
+        const top = el.dataset.at[0] === 'b' ? r.bottom - ih : r.top, drift = ih * .12;
+        if (!hits({ left: r.left + w * .1, right: r.right - w * .1, top: top + ih * .12 - drift, bottom: top + ih * .92 + drift }, 10)) return; }
+      el.style.display = 'none'; });
+    /* hanging strings and kaleere: they hang from the band at the edges; the test covers their swing (±10°), and they end above any words in that envelope */
+    sec.querySelectorAll('.gstr, .prop.hang').forEach(el => { el.style.display = ''; const w = el.offsetWidth, img = el.firstElementChild, side = el.dataset.at;
+      const isStr = el.classList.contains('gstr'), edge = isStr ? 4 : Math.max(w * .9, SW * .06), x0 = side === 'l' ? edge : SW - w - edge;
+      let len = SH * (isStr ? .7 : .4);
+      for (let it = 0; it < 4; it++) { const sway = Math.tan(10 * Math.PI / 180) * len;
+        const below = rs.filter(t => t.left < x0 + w + sway + 6 && t.right > x0 - sway - 6 && t.bottom > bandH).map(t => t.top);
+        len = Math.min(len, (below.length ? Math.min(...below) : SH) - bandH - 14); }
+      if (len < 56) { el.style.display = 'none'; return; }
+      Object.assign(el.style, { left: x0 + 'px', top: bandH + 'px' }); img.style.maxHeight = len + 'px'; img.style.width = 'auto'; img.style.maxWidth = '100%'; });
+  });
+}
+window.__placeFlora = placeAll;
+ScrollTrigger.addEventListener('refresh', () => unlock.done && placeAll());
+document.querySelectorAll('.fl img, .gstr img, .prop img, .swag img').forEach(i => i.addEventListener('load', () => unlock.done && placeAll()));
+addEventListener('resize', () => unlock.done && placeAll()); document.fonts && document.fonts.ready.then(() => unlock.done && placeAll());
+
+/* ---------- petals that drift down through the whole page, only in the side gutters (never over the words) ---------- */
+function startPetals() { if (startPetals.done || reduce) return; startPetals.done = true;
+  const box = $('#petals'), N = wide ? 10 : 6, srcs = [1, 2, 3, 4, 5, 6].map(i => L + 'florals/golden/petal_' + i + '.png');
+  let drift = 0; ScrollTrigger.create({ onUpdate: s => { drift = gsap.utils.clamp(-1, 1, s.getVelocity() / 2500); } });
+  function one(first) {
+    const p = document.createElement('img'); p.src = srcs[Math.floor(Math.random() * srcs.length)]; p.alt = ''; box.appendChild(p);
+    const W = innerWidth, H = innerHeight, col = Math.min(W - (wide ? 40 : 96), wide ? 1100 : 600), gut = (W - col) / 2;   /* the widest column (cards, book, copy), kept clear */
+    const left = Math.random() < .5, gw = Math.max(14, gut - 10), x = left ? gutterX(gw, true) : W - gutterX(gw, false);
+    function gutterX(g) { return gsap.utils.random(2, Math.max(4, g - 18)); }
+    const dur = gsap.utils.random(9, 15), sc = gsap.utils.random(.7, 1.2);
+    gsap.set(p, { x, y: first ? gsap.utils.random(-H * .2, H * .8) : -30, rotation: gsap.utils.random(0, 360), scale: sc });
+    gsap.to(p, { y: H + 40, duration: dur, ease: 'none', onUpdate() { gsap.set(p, { yPercent: drift * -60 }); }, onComplete: () => { p.remove(); one(false); } });
+    gsap.to(p, { x: x + gsap.utils.random(-8, 8), rotation: '+=' + gsap.utils.random(180, 420), duration: gsap.utils.random(2.6, 4), ease: 'sine.inOut', yoyo: true, repeat: -1 });
+  }
+  for (let i = 0; i < N; i++) setTimeout(() => one(true), i * 400);
+  /* where the book and the cards nearly fill the screen, the gutters are too thin: the petals rest there */
+  const thin = () => (innerWidth - Math.max(...['.book', '.card'].map(q => ($(q) || { offsetWidth: 0 }).offsetWidth))) / 2 < 30;
+  ['#story', '#rituals'].forEach(q => ScrollTrigger.create({ trigger: q, start: 'top 80%', end: 'bottom 20%', onToggle: st => { if (thin()) gsap.to(box, { autoAlpha: st.isActive ? 0 : 1, duration: .5 }); } }));
+}
+
+/* ?debug=1 shows errors on screen */
+if (/[?&]debug=1/.test(location.search)) { const box = document.createElement('pre');
+  box.style.cssText = 'position:fixed;left:6px;right:6px;bottom:6px;z-index:99999;max-height:40vh;overflow:auto;background:rgba(0,0,0,.85);color:#ff9;font:11px/1.3 monospace;padding:8px;border-radius:6px;white-space:pre-wrap';
+  const log = m => { box.textContent += m + '\n'; if (!box.isConnected) document.body.appendChild(box); };
+  addEventListener('error', e => log('error: ' + e.message + ' @' + (e.filename || '').split('/').pop() + ':' + e.lineno));
+  addEventListener('unhandledrejection', e => log('promise: ' + (e.reason && (e.reason.message || e.reason))));
+  const ce = console.error; console.error = (...a) => { log('caught: ' + a.map(x => x && x.message || x).join(' ')); ce(...a); };
+  log('debug on · ' + navigator.userAgent.slice(0, 90)); }
+</script>
+</body>
+</html>
