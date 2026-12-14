@@ -7,8 +7,7 @@
 <meta name="description" content="Namita &amp; Jaiveer invite you to their Anand Karaj on Sunday, 7 February 2027, New Delhi.">
 <meta property="og:title" content="Namita &amp; Jaiveer · Anand Karaj">
 <meta property="og:description" content="Join us for the wedding festivities, 6–7 February 2027, New Delhi.">
-<meta property="og:image" content="https://vidhu12.github.io/namita-jaiveer/og.jpg">
-<meta property="og:url" content="https://vidhu12.github.io/namita-jaiveer/">
+<meta property="og:image" content="og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#5a1410">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -243,6 +242,76 @@ body.locked .mute{display:none}
   #karaj .h{font-size:clamp(34px,3.6vw,54px)}
   .petals img{width:22px}
 }
+
+/* ===================== ALTERNATIVE COVERS (?cover=1…5; 0 = the red silk gatefold) ===================== */
+.card0.cv{perspective:1600px}
+.cv .tapcue{top:auto;bottom:calc(9svh + env(safe-area-inset-bottom))}
+/* 1. the phulkari dupatta, lifted like a veil */
+.cv1 .veil{position:absolute;inset:0;transform-origin:50% 0;will-change:transform,clip-path}
+.cv1 .veil img.cloth{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cv1 .veil::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 70% at 50% 45%,rgba(0,0,0,0) 55%,rgba(30,4,2,.45) 100%);pointer-events:none}
+.cv1 .kal{position:absolute;top:calc(clamp(20px,5vw,40px) - 2px);right:8%;width:clamp(96px,24vw,180px);transform-origin:50% 0;z-index:2;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+.cv1 .kal img{width:100%;height:auto;display:block}
+.cv1 .knot{position:absolute;top:0;right:calc(8% + clamp(96px,24vw,180px) / 2 - 14px);width:28px;height:clamp(22px,5vw,42px);z-index:3;border-radius:0 0 14px 14px;
+  background:linear-gradient(90deg,#8a5c18,#f0c66a 45%,#b98a32 70%,#7a5014);box-shadow:0 4px 8px rgba(0,0,0,.45)}   /* the gold cord the kaleere are tied with */
+/* 2. a cream card with a gold-foil Golden Temple */
+.cv2{background:radial-gradient(ellipse at 50% 40%,#5a1410,#2b0b08 75%)}
+.cv2 .ground{position:absolute;inset:0;background:inherit}
+.cv2 .lid{position:absolute;left:50%;top:50%;width:min(86vw,60vh);aspect-ratio:5/7;transform:translate(-50%,-50%);transform-origin:50% 0;will-change:transform;border-radius:6px;
+  background:#f5ecd8 center/cover no-repeat;box-shadow:0 30px 60px rgba(0,0,0,.55),0 4px 12px rgba(0,0,0,.35)}
+.cv2 .lid::before{content:'';position:absolute;inset:14px;border:2px solid #c8a04e;border-radius:3px;box-shadow:inset 0 0 0 5px #f5ecd8,inset 0 0 0 6px rgba(200,160,78,.8)}
+.cv2 .foil{position:absolute;left:7%;right:7%;top:15%;height:56%}
+.cv2 .corners{position:absolute;inset:22px;pointer-events:none}
+.cv2 .corners svg{position:absolute;width:20%;aspect-ratio:1;color:#c8a04e}
+.cv2 .corners svg:nth-child(1){left:0;top:0}.cv2 .corners svg:nth-child(2){right:0;top:0;transform:scaleX(-1)}.cv2 .corners svg:nth-child(3){left:0;bottom:0;transform:scaleY(-1)}.cv2 .corners svg:nth-child(4){right:0;bottom:0;transform:scale(-1,-1)}
+.cv2 .foil svg{width:100%;height:100%;overflow:visible}
+.cv2 .ok{position:absolute;left:0;right:0;top:7%;text-align:center;font-size:clamp(30px,8vw,44px);line-height:1;
+  background:linear-gradient(100deg,#9a6c22 0%,#e8c46a 35%,#fff0b8 50%,#e0b452 65%,#8a5c18 100%) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.cv2 .rule{position:absolute;left:30%;right:30%;top:73%;height:1px;background:linear-gradient(90deg,transparent,#c8a04e,transparent)}
+.cv2 .seal{top:84%;--sw:clamp(130px,30vw,210px)}
+.cv2 .tapcue{bottom:calc(2.5svh + env(safe-area-inset-bottom))}
+.cv2 .shade{position:absolute;inset:0;background:#000;opacity:0;border-radius:6px;pointer-events:none}
+/* 3. a real envelope with a red silk ribbon and the gold wax seal */
+.cv3{background:radial-gradient(ellipse at 50% 40%,#4a110d,#200807 75%)}
+.cv3 .ground{position:absolute;inset:0;background:inherit}
+.cv3 .env{position:absolute;left:50%;top:50%;height:min(94svh,calc(92vw * 16 / 9));aspect-ratio:9/16;transform:translate(-50%,-50%);filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.cv3 .env img.e{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cv3 .env img.open{opacity:0}
+.cv3 .ribbon{position:absolute;top:-2%;bottom:-2%;left:calc(var(--rx) * 100% - var(--rw) * 50%);width:calc(var(--rw) * 100%);will-change:transform;
+  background:linear-gradient(90deg,#5c0a08 0%,#a3201a 18%,#d04030 45%,#b8281e 60%,#7a1210 85%,#4a0806 100%);box-shadow:0 0 6px rgba(0,0,0,.35)}
+.cv3 .seal{left:calc(var(--sx) * 100%);top:calc(var(--sy) * 100%);--sw:calc(var(--ssz) * 100%);width:var(--sw);margin:calc(var(--sw) / -2) 0 0 calc(var(--sw) / -2)}
+.cv3 .slide{position:absolute;left:12%;right:12%;top:100%;aspect-ratio:9/16;overflow:hidden;border-radius:4px;border:6px solid #f6eedc;box-shadow:0 10px 24px rgba(0,0,0,.4);opacity:0}
+.cv3 .slide img{width:100%;height:100%;object-fit:cover}
+.cv3 .pocket{position:absolute;left:0;right:0;top:-80%;bottom:calc((1 - var(--my)) * 100%);overflow:hidden;z-index:3}
+/* 4. a red-and-gold rumala bundle tied with marigolds */
+.cv4 .ground{position:absolute;inset:0;pointer-events:none;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='34' height='34'><path d='M17 2 L32 17 L17 32 L2 17Z' fill='none' stroke='%23f0c66a' stroke-opacity='.12' stroke-width='.9'/><circle cx='17' cy='17' r='1.4' fill='%23ffe3a0' fill-opacity='.22'/></svg>"),radial-gradient(ellipse at 50% 45%,rgba(140,36,26,.45),rgba(0,0,0,.25) 70%)}
+.cv4 .bundle::after{content:'';position:absolute;inset:-3%;border:2px solid rgba(232,196,106,.55);border-radius:4px;pointer-events:none}
+.cv4 .bundle{position:absolute;left:50%;top:48%;width:min(78vw,62svh);aspect-ratio:1;transform:translate(-50%,-50%);transform-style:preserve-3d}
+.cv4 .win{position:absolute;inset:0;background:transparent;box-shadow:0 0 0 300vmax #3a0d0a}
+.cv4 .fold{position:absolute;inset:0;background-size:cover;will-change:transform;backface-visibility:hidden;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.cv4 .fold.t{clip-path:polygon(0 0,100% 0,50% 50%);transform-origin:50% 0}
+.cv4 .fold.b{clip-path:polygon(0 100%,100% 100%,50% 50%);transform-origin:50% 100%}
+.cv4 .fold.l{clip-path:polygon(0 0,0 100%,50% 50%);transform-origin:0 50%}
+.cv4 .fold.r{clip-path:polygon(100% 0,100% 100%,50% 50%);transform-origin:100% 50%}
+.cv4 .fold .sh{position:absolute;inset:0;background:linear-gradient(var(--d),rgba(255,230,180,.16),rgba(0,0,0,.28))}
+.cv4 .seams{position:absolute;inset:0;pointer-events:none}
+.cv4 .tie{position:absolute;inset:-6%;pointer-events:none}
+.cv4 .tie img{position:absolute;filter:drop-shadow(0 4px 5px rgba(0,0,0,.45))}
+.cv4 .tie .v{left:50%;top:0;height:100%;width:auto;transform:translateX(-50%)}
+.cv4 .tie .h{left:50%;top:50%;height:112%;width:auto;transform:translate(-50%,-50%) rotate(90deg)}
+.cv4 .tie .k{left:50%;top:50%;width:22%;transform:translate(-50%,-50%)}
+/* 5. dawn mist over the entrance, only a gold ੴ glowing */
+.cv5 .veil{position:absolute;inset:0;background:radial-gradient(ellipse 90% 70% at 50% 55%,rgba(255,246,228,.62),rgba(250,236,214,.86) 70%,rgba(245,230,205,.95))}
+.cv5 .mist{position:absolute;top:-10%;bottom:-10%;width:140%;mix-blend-mode:screen;opacity:.9;will-change:transform}
+.cv5 .mist img{width:100%;height:100%;object-fit:cover}
+.cv5 .m1{left:-20%}.cv5 .m2{left:-20%;opacity:.7;transform:scaleX(-1)}
+.cv5 .glow{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);text-align:center;will-change:transform}
+.cv5 .glow .halo{position:absolute;left:50%;top:50%;width:clamp(220px,46vw,420px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle,rgba(255,236,170,.9) 0%,rgba(255,214,120,.45) 30%,rgba(255,214,120,0) 70%)}
+.cv5 .glow span{position:relative;font-size:clamp(64px,18vw,120px);line-height:1;
+  background:linear-gradient(180deg,#f6d27a,#c8901e 55%,#7a4e10);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 2px rgba(90,50,8,.6)) drop-shadow(0 0 22px rgba(255,200,90,.95))}
+@media(min-aspect-ratio:4/3){.cv1 .kal{right:12%}.cv2 .lid{width:min(46vw,60vh)}.cv5 .glow span{font-size:clamp(90px,9vw,150px)}}
 </style>
 </head>
 <body class="locked">
@@ -479,7 +548,7 @@ document.querySelectorAll('svg[data-medal]').forEach((s, i) => { const id = 'mg'
     <g fill="url(#${id})" stroke="#6a4512" stroke-width=".5">${pet}${dots}<circle r="12" fill="none" stroke="url(#${id})" stroke-width="2.6"/><circle r="6.5"/>
     <circle r="40" fill="none" stroke="url(#${id})" stroke-width="1.1"/></g>`; });
 /* the slow light sweep across the waiting card */
-(function sweep() { if (reduce) return; const el = $('#sweep'), o = { x: -120 };
+(function sweep() { const el = $('#sweep'); if (reduce || !el) return; const o = { x: -120 };
   gsap.to(o, { x: 330, duration: 3.4, ease: 'sine.inOut', repeat: -1, repeatDelay: 2.6, onUpdate: () => el.style.setProperty('--sx', o.x + '%') }); })();
 
 /* ---------- 0. the opening: the card opens, the camera pushes into the glowing arch, the light blooms, the painting comes alive ---------- */
@@ -523,11 +592,110 @@ function showHero() { if (showHero.done) return; showHero.done = true;
   if (!reduce) { gsap.to('#couple', { yPercent: -6, scale: 1.04, ease: 'none', transformOrigin: '50% 100%', scrollTrigger: { trigger: '#cover', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.to('#cover .stage canvas', { yPercent: -2, ease: 'none', scrollTrigger: { trigger: '#cover', start: 'top top', end: 'bottom top', scrub: true } }); }
 }
+
+/* ===================== COVERS: ?cover=0…5 (0 = the red silk gatefold; no parameter = 3, the envelope) =====================
+   Each cover has its own closed state and its own opening; every one hands over to the same push into the arch. */
+const CVQ = new URLSearchParams(location.search).get('cover');
+const CV = CVQ === null ? 3 : Math.max(0, Math.min(5, parseInt(CVQ, 10) || 0));   /* the envelope is the default; ?cover=0 is the red gatefold */
+const CVF = n => L + 'florals/golden/covers/' + n + '.webp';   /* one pattern, so the build can ship them as WebP */
+const SEAL = `<div class="seal" id="seal"><div class="half h1"><img src="${L}florals/golden/seal_cut.webp" alt=""></div><div class="half h2"><img src="${L}florals/golden/seal_cut.webp" alt=""></div></div>`;
+const CORNER = `<svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M2 40 V2 H40"/><path d="M8 30 C8 16 16 8 30 8"/><path d="M14 14 C22 10 28 14 24 22 C20 28 12 22 14 14 Z"/><circle cx="6" cy="6" r="2" fill="currentColor"/><path d="M2 48 q4 -4 0 -8 M48 2 q-4 4 -8 0"/></g></svg>`;   /* a gold-foil corner flourish */
+const GATE = () => $('#gateImg').currentSrc || $('#gateImg').src;
+const ENVM = { sx: .5, sy: .335, ssz: .36, rx: .492, rw: .108, my: .58 };   /* measured on the painted envelope: seal at the flap tip, ribbon, mouth */
+function templeSVG() {   /* a gold-foil line drawing of the Harmandir Sahib on its sarovar */
+  const win = (x, y, w, h) => `<path d="M${x} ${y + h} V${y + h * .45} Q${x} ${y} ${x + w / 2} ${y} Q${x + w} ${y} ${x + w} ${y + h * .45} V${y + h}"/>`;
+  const dome = (cx, base, w, h) => `<path d="M${cx - w / 2} ${base} C${cx - w / 2 - w * .08} ${base - h * .45} ${cx - w * .2} ${base - h * .8} ${cx} ${base - h} C${cx + w * .2} ${base - h * .8} ${cx + w / 2 + w * .08} ${base - h * .45} ${cx + w / 2} ${base}"/><path d="M${cx} ${base - h} v${-h * .3}"/><circle cx="${cx}" cy="${base - h * 1.32}" r="${w * .05}"/>`;
+  const chh = (cx, base) => `<path d="M${cx - 5} ${base} v-9 M${cx + 5} ${base} v-9 M${cx - 7} ${base - 9} h14"/>${dome(cx, base - 9, 12, 10)}`;
+  let w = ''; for (let i = 0; i < 5; i++) w += win(64 + i * 15, 92, 10, 22); let u = ''; for (let i = 0; i < 3; i++) u += win(80 + i * 15, 60, 10, 14);
+  let m = ''; for (let i = 0; i < 17; i++) m += `<path d="M${60 + i * 5} 80 v-4 h3 v4"/>`;
+  let water = ''; for (let i = 0; i < 5; i++) water += `<path d="M${18 + i * 6} ${132 + i * 6} q12 -3 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0" opacity="${.9 - i * .14}"/>`;
+  return `<defs><linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6c22"/><stop offset=".35" stop-color="#e8c46a"/><stop offset=".5" stop-color="#fff0b8"/><stop offset=".65" stop-color="#d9ac4a"/><stop offset="1" stop-color="#8a5c18"/></linearGradient></defs>
+    <g fill="none" stroke="url(#foil)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 126 H50 M150 126 H200"/><path d="M46 126 H154 M50 120 H150 M50 120 V126 M150 120 V126"/>
+    <path d="M58 120 V80 H142 V120 M56 80 H144"/>${m}${w}<path d="M74 74 V60 H126 V74 M72 60 H128"/>${u}
+    ${dome(100, 60, 40, 34)}${chh(60, 80)}${chh(140, 80)}${chh(76, 60)}${chh(124, 60)}
+    ${water}<g opacity=".35" transform="translate(0 252) scale(1 -1)"><path d="M58 120 V96 H142 V120"/>${dome(100, 96, 40, 20)}</g></g>`;
+}
+const COVERS = {
+  1: { html: () => `<div class="veil"><img class="cloth" src="${CVF(wide ? 'dupatta_wide' : 'dupatta')}" alt="A folded phulkari dupatta"><div class="knot"></div><div class="kal"><img src="${L}florals/golden/kaleere_cut.webp" alt=""></div></div><div class="tapcue" id="tapcue">tap to open</div>`,
+       idle() { if (!reduce) gsap.to('.cv1 .kal', { rotation: 3, duration: 2.6, ease: 'sine.inOut', yoyo: true, repeat: -1 }); },
+       open(tl) {   /* the kaleere swing and jingle, then the dupatta is lifted away like a veil */
+         tl.to('#tapcue', { opacity: 0, duration: .3 }, 0)
+           .to('.cv1 .kal', { keyframes: [{ rotation: -18, duration: .18 }, { rotation: 14, duration: .2 }, { rotation: -9, duration: .2 }, { rotation: 5, duration: .2 }, { rotation: 0, duration: .25 }], ease: 'sine.inOut', overwrite: true }, 0)
+           .fromTo('.cv1 .veil', { clipPath: 'inset(0% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 100% 0%)', duration: 1.7, ease: 'power2.inOut' }, .9)
+           .to('.cv1 .veil', { yPercent: -18, scaleY: .92, skewY: -3, rotation: -1.5, duration: 1.7, ease: 'power2.inOut' }, .9);
+         return 2.0; } },
+  2: { html: () => `<div class="ground"></div><div class="lid" style="background-image:url(${CVF('paper')})"><div class="corners">${CORNER.repeat(4)}</div><div class="ok gurmukhi" lang="pa">ੴ</div><div class="foil"><svg viewBox="0 0 200 160" aria-hidden="true">${templeSVG()}</svg></div><div class="rule"></div>${SEAL}<div class="shade"></div></div><div class="tapcue" id="tapcue">tap to open</div>`,
+       idle() { const ps = [...document.querySelectorAll('.cv2 .foil path')]; ps.forEach(p => { const l = p.getTotalLength(); p.style.strokeDasharray = l; p.style.strokeDashoffset = l; });
+         gsap.to(ps, { strokeDashoffset: 0, duration: 2.6, ease: 'power2.inOut', stagger: .015, delay: .3 });
+         if (!reduce) gsap.fromTo('.cv2 .ok', { backgroundPosition: '100% 0' }, { backgroundPosition: '0% 0', duration: 2.6, ease: 'sine.inOut', repeat: -1, repeatDelay: 2.4 }); },
+       open(tl) {   /* the seal cracks, then the card front lifts on a hinge at its top */
+         tl.to('#tapcue', { opacity: 0, duration: .3 }, 0).to('#seal', { scale: .94, duration: .16 }, 0)
+           .to('#seal .h1', { xPercent: -60, yPercent: 60, rotation: -30, opacity: 0, duration: .9, ease: 'power2.in' }, .2)
+           .to('#seal .h2', { xPercent: 60, yPercent: 70, rotation: 32, opacity: 0, duration: .9, ease: 'power2.in' }, .2)
+           .to('.cv2 .lid', { rotationX: -100, duration: 1.5, ease: 'power3.inOut', transformPerspective: 1400 }, .75)
+           .to('.cv2 .shade', { opacity: .6, duration: 1.5, ease: 'power2.in' }, .75)
+           .to('.cv2 .ground', { opacity: 0, duration: .9, ease: 'sine.inOut' }, 1.1).set('.card0.cv2', { background: 'transparent' }, 1.1);
+         return 1.9; } },
+  3: { html: () => `<div class="ground"></div><div class="env" style="--sx:${ENVM.sx};--sy:${ENVM.sy};--ssz:${ENVM.ssz};--rx:${ENVM.rx};--rw:${ENVM.rw};--my:${ENVM.my}">
+         <img class="e closed" src="${CVF('envelope_closed')}" alt="A cream envelope tied with a red silk ribbon"><img class="e open" src="${CVF('envelope_open')}" alt="">
+         <div class="pocket"><div class="slide"><img src="${GATE()}" alt=""></div></div><div class="ribbon"></div>${SEAL}</div><div class="tapcue" id="tapcue">tap to open</div>`,
+       open(tl) {   /* the ribbon slides off, the seal cracks, the flap opens, a card with the entrance slides out and fills the screen */
+         const env = $('.cv3 .env').getBoundingClientRect(), W = innerWidth, H = $('#cover').clientHeight;
+         tl.to('#tapcue', { opacity: 0, duration: .3 }, 0)
+           .to('#seal', { scale: .94, duration: .16 }, 0)
+           .to('#seal .h1', { xPercent: -60, yPercent: 60, rotation: -30, opacity: 0, duration: .9, ease: 'power2.in' }, .2)
+           .to('#seal .h2', { xPercent: 60, yPercent: 70, rotation: 32, opacity: 0, duration: .9, ease: 'power2.in' }, .2)
+           .to('.cv3 .ribbon', { yPercent: 110, opacity: 0, duration: 1.0, ease: 'power2.in' }, .5)
+           .to('.cv3 .env img.open', { opacity: 1, duration: .7, ease: 'sine.inOut' }, .8)
+           .set('.cv3 .slide', { opacity: 1 }, 1.3)
+           .to('.cv3 .slide', { yPercent: -66, duration: 1.0, ease: 'power2.out' }, 1.3)
+           .add(() => {   /* the card leaves the pocket and grows to the screen, where it becomes the entrance itself */
+             const s = $('.cv3 .slide'), r = s.getBoundingClientRect(); document.querySelector('.card0').appendChild(s);
+             Object.assign(s.style, { position: 'fixed', left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', right: 'auto', margin: 0, transform: 'none', zIndex: 20 });
+             gsap.to(s, { left: 0, top: 0, width: W, height: H, borderWidth: 0, borderRadius: 0, duration: 1.0, ease: 'power3.inOut' }); }, 2.35)
+           .to(['.cv3 .env', '.cv3 .ground'], { opacity: 0, duration: .6 }, 2.6);
+         return 3.35; } },
+  4: { html: () => `<div class="ground"></div><div class="bundle"><div class="win"></div>
+         ${['t', 'b', 'l', 'r'].map((k, i) => `<div class="fold ${k}" style="background-image:url(${CVF('rumala')});--d:${['180deg', '0deg', '90deg', '270deg'][i]}"><div class="sh"></div></div>`).join('')}
+         <svg class="seams" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 0 L100 100 M100 0 L0 100" stroke="#e8c46a" stroke-width=".5" vector-effect="non-scaling-stroke" opacity=".9"/><rect x=".5" y=".5" width="99" height="99" fill="none" stroke="#e8c46a" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+         <div class="tie"><img class="v" src="${L}florals/golden/garland_marigold_v_cut.webp" alt=""><img class="h" src="${L}florals/golden/garland_marigold_v_cut.webp" alt=""><img class="k" src="${L}florals/golden/petal_2.png" alt=""></div></div>
+         <div class="tapcue" id="tapcue">tap to open</div>`,
+       open(tl) {   /* the marigold string loosens and falls, the four folds open outward, and the window onto the entrance fills the screen */
+         tl.to('#tapcue', { opacity: 0, duration: .3 }, 0)
+           .to('.cv4 .tie', { y: '40vh', rotation: 12, opacity: 0, duration: .9, ease: 'power2.in' }, 0)
+           .to('.cv4 .seams', { opacity: 0, duration: .4 }, .5)
+           .to('.cv4 .fold.t', { rotationX: 178, duration: 1.1, ease: 'power2.inOut', transformPerspective: 1200 }, .6)
+           .to('.cv4 .fold.b', { rotationX: -178, duration: 1.1, ease: 'power2.inOut', transformPerspective: 1200 }, .72)
+           .to('.cv4 .fold.l', { rotationY: -178, duration: 1.1, ease: 'power2.inOut', transformPerspective: 1200 }, .84)
+           .to('.cv4 .fold.r', { rotationY: 178, duration: 1.1, ease: 'power2.inOut', transformPerspective: 1200 }, .96)
+           .add(() => { const b = $('.cv4 .bundle'), r = b.getBoundingClientRect(), W = innerWidth, H = $('#cover').clientHeight;
+             gsap.to('.cv4 .fold', { opacity: 0, duration: .3 });
+             gsap.to(b, { scale: Math.max(W / r.width, H / r.height) * 1.5, duration: 1.0, ease: 'power3.inOut' }); gsap.to('.cv4 .ground', { opacity: 0, duration: .8 }); }, 2.1);
+         return 3.0; } },
+  5: { html: () => `<div class="veil"></div><div class="mist m1"><img src="${CVF('mist')}" alt=""></div><div class="mist m2"><img src="${CVF('mist')}" alt=""></div>
+         <div class="glow"><div class="halo"></div><span class="gurmukhi" lang="pa">ੴ</span></div><div class="tapcue" id="tapcue">tap to open</div>`,
+       idle() { if (reduce) return; gsap.to('.cv5 .m1', { xPercent: 8, duration: 14, ease: 'sine.inOut', yoyo: true, repeat: -1 }); gsap.to('.cv5 .m2', { xPercent: -8, duration: 17, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+         gsap.to('.cv5 .halo', { scale: 1.08, opacity: .85, duration: 3.2, ease: 'sine.inOut', yoyo: true, repeat: -1 }); },
+       open(tl) {   /* the mist parts to the sides and the light of the ੴ leads into the arch */
+         const [ax, ay] = archPoint(), g = $('.cv5 .glow').getBoundingClientRect();
+         tl.to('#tapcue', { opacity: 0, duration: .3 }, 0)
+           .to('.cv5 .m1', { xPercent: -70, opacity: 0, duration: 1.8, ease: 'power2.inOut', overwrite: true }, 0)
+           .to('.cv5 .m2', { xPercent: 70, opacity: 0, duration: 1.8, ease: 'power2.inOut', overwrite: true }, 0)
+           .to('.cv5 .veil', { opacity: 0, duration: 1.6, ease: 'sine.inOut' }, .2)
+           .to('.cv5 .glow', { x: ax - (g.left + g.width / 2), y: ay - (g.top + g.height / 2), scale: .35, duration: 1.6, ease: 'power2.inOut' }, .5)
+           .to('.cv5 .glow', { opacity: 0, duration: .6 }, 1.7);
+         return 1.4; } },
+};
+if (CV) { const c = $('#card0'); c.className = 'card0 cv cv' + CV; c.innerHTML = COVERS[CV].html(); if (COVERS[CV].idle) addEventListener('load', () => COVERS[CV].idle()); }
 function enter() {   /* named for the screenshot harness */
   if (enter.done) return; enter.done = true;
   const [ax, ay] = archPoint(), W = $('#cover').clientWidth, H = $('#cover').clientHeight, R = Math.hypot(Math.max(ax, W - ax), Math.max(ay, H - ay)) * 2.4 / 10;
   gsap.set('#bloom', { x: ax, y: ay, scale: .2, opacity: 0 });
   const tl = gsap.timeline();
+  let T = 1.6;   /* when the entrance is revealed and the push may begin */
+  if (CV) { T = COVERS[CV].open(tl); tl.add(() => { $('#card0').style.display = 'none'; }, T + .9); }
+  else
   /* the wax seal is pressed, cracks along the seam and its two halves fall away; then the card's panels swing open */
   tl.to('#seal', { scale: .94, duration: .16, ease: 'power2.out' }, 0).to('#tapcue', { opacity: 0, duration: .3 }, 0)
     .to('#seal .h1', { xPercent: -60, yPercent: 60, rotation: -30, opacity: 0, duration: 1.0, ease: 'power2.in' }, .2)
@@ -535,14 +703,15 @@ function enter() {   /* named for the screenshot harness */
     .to('.flap.l', { rotationY: -112, duration: 1.5, ease: 'power3.inOut' }, .55)
     .to('.flap.r', { rotationY: 112, duration: 1.5, ease: 'power3.inOut' }, .55)
     .to('.flap .shade', { opacity: .55, duration: 1.5, ease: 'power2.in' }, .55)
-    .add(() => { $('#card0').style.display = 'none'; }, 2.05)
+    .add(() => { $('#card0').style.display = 'none'; }, 2.05);
+  tl
     /* the slow push into the glowing arch */
-    .to('#gate', { scale: wide ? 2.8 : 2.4, transformOrigin: `${ax}px ${ay}px`, duration: 2.4, ease: 'power2.in' }, 1.6)
-    .to('#bloom', { opacity: 1, scale: R, duration: 1.7, ease: 'power2.in' }, 2.3)
-    .add(showHero, 4.1)
-    .to('#bloom', { opacity: 0, duration: 1.6, ease: 'sine.out' }, 4.2)
-    .add(() => { wake(); startBirds(); revealWelcome(); }, 4.3)
-    .add(unlock, 5.2);
+    .to('#gate', { scale: wide ? 2.8 : 2.4, transformOrigin: `${ax}px ${ay}px`, duration: 2.4, ease: 'power2.in' }, T)
+    .to('#bloom', { opacity: 1, scale: R, duration: 1.7, ease: 'power2.in' }, T + .7)
+    .add(showHero, T + 2.5)
+    .to('#bloom', { opacity: 0, duration: 1.6, ease: 'sine.out' }, T + 2.6)
+    .add(() => { wake(); startBirds(); revealWelcome(); }, T + 2.7)
+    .add(unlock, T + 3.6);
 }
 /* painted pigeons cross the sky; each wing is one half of the cut-out, folding toward the body */
 function startBirds() { if (startBirds.done || reduce) return; startBirds.done = true;
